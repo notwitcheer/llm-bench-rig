@@ -1,0 +1,11 @@
+FROM @BASE@
+# the same system deps the agent installer step adds at take time (curl git ripgrep xz), only when missing
+RUN m=""; command -v curl >/dev/null 2>&1 || m="$m curl"; command -v git >/dev/null 2>&1 || m="$m git"; \
+    command -v rg >/dev/null 2>&1 || m="$m ripgrep"; command -v xz >/dev/null 2>&1 || m="$m xz-utils"; \
+    if [ -n "$m" ]; then apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y $m; fi
+# Hermes Agent @VER@, installed the way the take-time install does it (same flags, same HERMES_HOME)
+RUN for i in 1 2 3 4 5; do curl -fsSL @INST@ -o /tmp/hermes-install.sh && break; sleep 20; done; [ -s /tmp/hermes-install.sh ] \
+ && HERMES_HOME=/tmp/hermes bash /tmp/hermes-install.sh --skip-setup --branch @VER@ > /opt/hermes-bake-install.log 2>&1 \
+ && rm -f /tmp/hermes-install.sh \
+ && HERMES_HOME=/tmp/hermes /root/.local/bin/hermes --version > /opt/hermes-bake-version.txt 2>&1 \
+ && mkdir -p /tmp/hermes/sessions /tmp/hermes/skills /tmp/hermes/memories
