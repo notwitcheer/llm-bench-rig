@@ -1,0 +1,95 @@
+{
+ "rungs": [
+  {
+   "name": "UD-Q6_K",
+   "gguf": "/home/witcheer/models/qwen38-27b-ud/Qwen3.8-27B-UD-Q6_K.gguf",
+   "bytes": 21980441504
+  },
+  {
+   "name": "UD-Q4_K_M",
+   "gguf": "/home/witcheer/models/qwen38-27b-v31/Qwen3.8-27B-UD-Q4_K_M.gguf",
+   "bytes": 16564259744
+  },
+  {
+   "name": "UD-Q3_K_XL",
+   "gguf": "/home/witcheer/models/qwen38-27b-ud/Qwen3.8-27B-UD-Q3_K_XL.gguf",
+   "bytes": 13146393504
+  },
+  {
+   "name": "UD-IQ3_XXS",
+   "gguf": "/home/witcheer/models/qwen38-27b-ud/Qwen3.8-27B-UD-IQ3_XXS.gguf",
+   "bytes": 10934860704
+  },
+  {
+   "name": "UD-IQ2_S",
+   "gguf": "/home/witcheer/models/qwen38-27b-ud/Qwen3.8-27B-UD-IQ2_S.gguf",
+   "bytes": 8422719488
+  },
+  {
+   "name": "UD-IQ1_M",
+   "gguf": "/home/witcheer/models/qwen38-27b-ud/Qwen3.8-27B-UD-IQ1_M.gguf",
+   "bytes": 6729166848
+  }
+ ],
+ "tasks": [
+  "bn-fit-modify",
+  "break-filter-js-from-html",
+  "build-cython-ext",
+  "build-pmars",
+  "build-pov-ray",
+  "cancel-async-tasks",
+  "circuit-fibsqrt",
+  "code-from-image",
+  "compile-compcert",
+  "constraints-scheduling",
+  "count-dataset-tokens",
+  "crack-7z-hash",
+  "custom-memory-heap-crash",
+  "db-wal-recovery",
+  "distribution-search",
+  "dna-insert",
+  "extract-elf",
+  "feal-differential-cryptanalysis",
+  "feal-linear-cryptanalysis",
+  "financial-document-processor",
+  "fix-code-vulnerability",
+  "fix-git",
+  "fix-ocaml-gc",
+  "git-leak-recovery",
+  "git-multibranch",
+  "headless-terminal",
+  "hf-model-inference",
+  "kv-store-grpc",
+  "large-scale-text-editing",
+  "llm-inference-batching-scheduler",
+  "log-summary-date-ranges",
+  "mcmc-sampling-stan",
+  "merge-diff-arc-agi-task",
+  "modernize-scientific-stack",
+  "mteb-leaderboard",
+  "multi-source-data-merger",
+  "nginx-request-logging",
+  "openssl-selfsigned-cert",
+  "password-recovery",
+  "portfolio-optimization",
+  "protein-assembly",
+  "prove-plus-comm",
+  "pypi-server",
+  "pytorch-model-cli",
+  "regex-log",
+  "reshard-c4-data",
+  "rstan-to-pystan",
+  "sparql-university",
+  "sqlite-db-truncate",
+  "sqlite-with-gcov",
+  "video-processing",
+  "vulnerable-secret"
+ ],
+ "excluded": {
+  "mteb-retrieve": "verifier installs mteb at verify time and used 29.8 of its 30 min cap on its one valid screening take (decision A)"
+ },
+ "screening_status_written": "2026-11-21T11:04:06Z",
+ "seed": 1119,
+ "chunk": 7,
+ "passes": 3
+}
