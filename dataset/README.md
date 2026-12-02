@@ -29,6 +29,13 @@ configs:
 
 Speed and quality benchmarks for quantized LLMs on NVIDIA RTX 5090 32GB, measured with [llm-bench-rig](https://github.com/notwitcheer/llm-bench-rig).
 
+## explore and reproduce
+
+- pick a model file for your VRAM (interactive Space): [witcheer/gpu-llm-picker](https://huggingface.co/spaces/witcheer/gpu-llm-picker)
+- harness and full reports: [github.com/notwitcheer/llm-bench-rig](https://github.com/notwitcheer/llm-bench-rig)
+- RTX 50-series (sm_120) build fixes: [github.com/notwitcheer/sm120-field-guide](https://github.com/notwitcheer/sm120-field-guide)
+- lab notes: [t.me/witcheergrimoire](https://t.me/witcheergrimoire) · daily: [x.com/witcheer](https://x.com/witcheer) · weekly newsletter: [buttondown.com/witcheer](https://buttondown.com/witcheer?tag=hf)
+
 ## Quality Benchmarks
 
 Generative evaluation through llama-server chat completions. Replicates standard benchmark methodology using custom evaluators — no `lm-evaluation-harness` dependency.
