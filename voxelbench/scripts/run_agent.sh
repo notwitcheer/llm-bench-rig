@@ -41,6 +41,10 @@ telemetry:
     send: false
     offer_version: 2
 EOF
+# reasoning effort knob (2026-12-04, HARDENING L57): on a custom route Hermes sends reasoning_effort "medium" unless the profile
+# says otherwise (CPU proxy smoke 2026-12-04). a model whose chat template only takes its own level names needs one of them:
+# VX_EFFORT=<level> writes agent.reasoning_effort into the bench profile. unset = unchanged behaviour for every earlier item.
+if [ -n "${VX_EFFORT:-}" ]; then sed -i "s/^  clarify_timeout: 20$/  clarify_timeout: 20\n  reasoning_effort: \"$VX_EFFORT\"/" "$H/config.yaml"; echo "[voxel $SLUG] $(date +%T) agent.reasoning_effort=$VX_EFFORT" >> "$LOG"; fi
 cat > "$H/SOUL.md" <<'EOF'
 You are a capable autonomous coding agent. Work without asking the user questions: nobody is watching this session.
 EOF
