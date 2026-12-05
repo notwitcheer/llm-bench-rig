@@ -15,6 +15,8 @@
 - **Context:** Qwen4 loads at 262,144 tokens with f16 and with q8_0 KV on this card. That is a load-and-small-prefill ladder result, not a full-window fill.
 - One run per leg, one card, one engine build for the Qwen4 side. The verdict is about these two files on this card under this build. It is not a general ranking of the two models.
 
+![The served-slot decision: Qwen4 scores 65 against Qwen3.8's 81 of 100 on multi-turn tool calls](qwen4-35b-a3b-fullpass-card.png)
+
 ## Setup
 
 | item | Qwen4-35B-A3B UD-Q4_K_M | Qwen3.8-27B Q6_K (comparator) |
