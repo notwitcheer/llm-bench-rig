@@ -1,0 +1,316 @@
+{
+ "n_items": 20,
+ "byte_equal": 20,
+ "mismatches": 0,
+ "wellformed": 20,
+ "wellformed_accepted": 20,
+ "accept_rule": "parser bucket in {ok, no_call} (A2 clarification, 2026-12-04 09:31 CET: no_call is the correct shape for irrelevance items)",
+ "parser_buckets": {
+  "ok": 16,
+  "no_call": 4
+ },
+ "scoring_path": "server_text",
+ "server_flags_note": "server started with --special (rev 2)",
+ "items": [
+  {
+   "id": "live_parallel_0-0-0",
+   "sets": [
+    "S1"
+   ],
+   "ids_returned": 224,
+   "server_text_chars": 897,
+   "hf_decode_chars": 897,
+   "byte_equal": true,
+   "first_diff_at": null,
+   "eos_stripped": "<|im_end|>",
+   "stop_type": "eos",
+   "parser_bucket": "ok",
+   "wellformed": true
+  },
+  {
+   "id": "live_parallel_1-0-1",
+   "sets": [
+    "S1"
+   ],
+   "ids_returned": 91,
+   "server_text_chars": 415,
+   "hf_decode_chars": 415,
+   "byte_equal": true,
+   "first_diff_at": null,
+   "eos_stripped": "<|im_end|>",
+   "stop_type": "eos",
+   "parser_bucket": "ok",
+   "wellformed": true
+  },
+  {
+   "id": "live_parallel_10-6-0",
+   "sets": [
+    "S1"
+   ],
+   "ids_returned": 249,
+   "server_text_chars": 760,
+   "hf_decode_chars": 760,
+   "byte_equal": true,
+   "first_diff_at": null,
+   "eos_stripped": "<|im_end|>",
+   "stop_type": "eos",
+   "parser_bucket": "ok",
+   "wellformed": true
+  },
+  {
+   "id": "live_parallel_11-7-0",
+   "sets": [
+    "S1"
+   ],
+   "ids_returned": 465,
+   "server_text_chars": 1710,
+   "hf_decode_chars": 1710,
+   "byte_equal": true,
+   "first_diff_at": null,
+   "eos_stripped": "<|im_end|>",
+   "stop_type": "eos",
+   "parser_bucket": "ok",
+   "wellformed": true
+  },
+  {
+   "id": "live_parallel_12-8-0",
+   "sets": [
+    "S1"
+   ],
+   "ids_returned": 584,
+   "server_text_chars": 2006,
+   "hf_decode_chars": 2006,
+   "byte_equal": true,
+   "first_diff_at": null,
+   "eos_stripped": "<|im_end|>",
+   "stop_type": "eos",
+   "parser_bucket": "ok",
+   "wellformed": true
+  },
+  {
+   "id": "live_multiple_0-0-0",
+   "sets": [
+    "S2"
+   ],
+   "ids_returned": 135,
+   "server_text_chars": 524,
+   "hf_decode_chars": 524,
+   "byte_equal": true,
+   "first_diff_at": null,
+   "eos_stripped": "<|im_end|>",
+   "stop_type": "eos",
+   "parser_bucket": "ok",
+   "wellformed": true
+  },
+  {
+   "id": "live_multiple_1-0-1",
+   "sets": [
+    "S2"
+   ],
+   "ids_returned": 81,
+   "server_text_chars": 292,
+   "hf_decode_chars": 292,
+   "byte_equal": true,
+   "first_diff_at": null,
+   "eos_stripped": "<|im_end|>",
+   "stop_type": "eos",
+   "parser_bucket": "ok",
+   "wellformed": true
+  },
+  {
+   "id": "live_multiple_1009-238-0",
+   "sets": [
+    "S2"
+   ],
+   "ids_returned": 81,
+   "server_text_chars": 249,
+   "hf_decode_chars": 249,
+   "byte_equal": true,
+   "first_diff_at": null,
+   "eos_stripped": "<|im_end|>",
+   "stop_type": "eos",
+   "parser_bucket": "ok",
+   "wellformed": true
+  },
+  {
+   "id": "live_multiple_1014-243-0",
+   "sets": [
+    "S2"
+   ],
+   "ids_returned": 55,
+   "server_text_chars": 234,
+   "hf_decode_chars": 234,
+   "byte_equal": true,
+   "first_diff_at": null,
+   "eos_stripped": "<|im_end|>",
+   "stop_type": "eos",
+   "parser_bucket": "ok",
+   "wellformed": true
+  },
+  {
+   "id": "live_multiple_1020-249-0",
+   "sets": [
+    "S2"
+   ],
+   "ids_returned": 77,
+   "server_text_chars": 282,
+   "hf_decode_chars": 282,
+   "byte_equal": true,
+   "first_diff_at": null,
+   "eos_stripped": "<|im_end|>",
+   "stop_type": "eos",
+   "parser_bucket": "ok",
+   "wellformed": true
+  },
+  {
+   "id": "multiple_0",
+   "sets": [
+    "S3"
+   ],
+   "ids_returned": 135,
+   "server_text_chars": 452,
+   "hf_decode_chars": 452,
+   "byte_equal": true,
+   "first_diff_at": null,
+   "eos_stripped": "<|im_end|>",
+   "stop_type": "eos",
+   "parser_bucket": "ok",
+   "wellformed": true
+  },
+  {
+   "id": "multiple_1",
+   "sets": [
+    "S3"
+   ],
+   "ids_returned": 64,
+   "server_text_chars": 209,
+   "hf_decode_chars": 209,
+   "byte_equal": true,
+   "first_diff_at": null,
+   "eos_stripped": "<|im_end|>",
+   "stop_type": "eos",
+   "parser_bucket": "ok",
+   "wellformed": true
+  },
+  {
+   "id": "multiple_10",
+   "sets": [
+    "S3"
+   ],
+   "ids_returned": 358,
+   "server_text_chars": 1713,
+   "hf_decode_chars": 1713,
+   "byte_equal": true,
+   "first_diff_at": null,
+   "eos_stripped": "<|im_end|>",
+   "stop_type": "eos",
+   "parser_bucket": "no_call",
+   "wellformed": true
+  },
+  {
+   "id": "multiple_102",
+   "sets": [
+    "S3"
+   ],
+   "ids_returned": 76,
+   "server_text_chars": 250,
+   "hf_decode_chars": 250,
+   "byte_equal": true,
+   "first_diff_at": null,
+   "eos_stripped": "<|im_end|>",
+   "stop_type": "eos",
+   "parser_bucket": "ok",
+   "wellformed": true
+  },
+  {
+   "id": "multiple_103",
+   "sets": [
+    "S3"
+   ],
+   "ids_returned": 66,
+   "server_text_chars": 232,
+   "hf_decode_chars": 232,
+   "byte_equal": true,
+   "first_diff_at": null,
+   "eos_stripped": "<|im_end|>",
+   "stop_type": "eos",
+   "parser_bucket": "ok",
+   "wellformed": true
+  },
+  {
+   "id": "irrelevance_0",
+   "sets": [
+    "S4"
+   ],
+   "ids_returned": 184,
+   "server_text_chars": 673,
+   "hf_decode_chars": 673,
+   "byte_equal": true,
+   "first_diff_at": null,
+   "eos_stripped": "<|im_end|>",
+   "stop_type": "eos",
+   "parser_bucket": "no_call",
+   "wellformed": true
+  },
+  {
+   "id": "irrelevance_10",
+   "sets": [
+    "S4"
+   ],
+   "ids_returned": 826,
+   "server_text_chars": 2678,
+   "hf_decode_chars": 2678,
+   "byte_equal": true,
+   "first_diff_at": null,
+   "eos_stripped": "<|im_end|>",
+   "stop_type": "eos",
+   "parser_bucket": "ok",
+   "wellformed": true
+  },
+  {
+   "id": "irrelevance_103",
+   "sets": [
+    "S4"
+   ],
+   "ids_returned": 142,
+   "server_text_chars": 600,
+   "hf_decode_chars": 600,
+   "byte_equal": true,
+   "first_diff_at": null,
+   "eos_stripped": "<|im_end|>",
+   "stop_type": "eos",
+   "parser_bucket": "no_call",
+   "wellformed": true
+  },
+  {
+   "id": "irrelevance_110",
+   "sets": [
+    "S4"
+   ],
+   "ids_returned": 253,
+   "server_text_chars": 1061,
+   "hf_decode_chars": 1061,
+   "byte_equal": true,
+   "first_diff_at": null,
+   "eos_stripped": "<|im_end|>",
+   "stop_type": "eos",
+   "parser_bucket": "no_call",
+   "wellformed": true
+  },
+  {
+   "id": "irrelevance_114",
+   "sets": [
+    "S4"
+   ],
+   "ids_returned": 132,
+   "server_text_chars": 584,
+   "hf_decode_chars": 584,
+   "byte_equal": true,
+   "first_diff_at": null,
+   "eos_stripped": "<|im_end|>",
+   "stop_type": "eos",
+   "parser_bucket": "ok",
+   "wellformed": true
+  }
+ ]
+}

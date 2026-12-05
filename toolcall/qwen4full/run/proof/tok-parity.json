@@ -1,0 +1,151 @@
+{
+ "prompts": 1998,
+ "mismatches": 0,
+ "hf_total_tokens": 1996951,
+ "examples": [],
+ "boundary": [
+  {
+   "text": "<|im_start|>user\nhi<|im_end|>\n",
+   "hf": [
+    248045,
+    846,
+    198,
+    5834,
+    248046,
+    198
+   ],
+   "srv": [
+    248045,
+    846,
+    198,
+    5834,
+    248046,
+    198
+   ],
+   "equal": true
+  },
+  {
+   "text": "<|im_start|>assistant\n<think>\nabc\n</think>\n\nhello",
+   "hf": [
+    248045,
+    74455,
+    198,
+    248068,
+    198,
+    13290,
+    198,
+    248069,
+    271,
+    14556
+   ],
+   "srv": [
+    248045,
+    74455,
+    198,
+    248068,
+    198,
+    13290,
+    198,
+    248069,
+    271,
+    14556
+   ],
+   "equal": true
+  },
+  {
+   "text": "<|im_start|>assistant\n<think></think>\n\nok<|im_end|>\n",
+   "hf": [
+    248045,
+    74455,
+    198,
+    248068,
+    248069,
+    271,
+    547,
+    248046,
+    198
+   ],
+   "srv": [
+    248045,
+    74455,
+    198,
+    248068,
+    248069,
+    271,
+    547,
+    248046,
+    198
+   ],
+   "equal": true
+  },
+  {
+   "text": "<tool_call>\n<function=get_weather>\n<parameter=city>\nParis\n</parameter>\n</function>\n</tool_call>",
+   "hf": [
+    248058,
+    198,
+    27,
+    1628,
+    27362,
+    67017,
+    29,
+    198,
+    27,
+    15704,
+    28,
+    8656,
+    29,
+    198,
+    57590,
+    198,
+    510,
+    15704,
+    29,
+    198,
+    510,
+    1628,
+    29,
+    198,
+    248059
+   ],
+   "srv": [
+    248058,
+    198,
+    27,
+    1628,
+    27362,
+    67017,
+    29,
+    198,
+    27,
+    15704,
+    28,
+    8656,
+    29,
+    198,
+    57590,
+    198,
+    510,
+    15704,
+    29,
+    198,
+    510,
+    1628,
+    29,
+    198,
+    248059
+   ],
+   "equal": true
+  }
+ ],
+ "tokenizer_dir_files": [
+  "FETCH.txt",
+  "SHA256SUMS.txt",
+  "chat_template.jinja",
+  "config.json",
+  "generation_config.json",
+  "merges.txt",
+  "tokenizer.json",
+  "tokenizer_config.json",
+  "vocab.json"
+ ]
+}

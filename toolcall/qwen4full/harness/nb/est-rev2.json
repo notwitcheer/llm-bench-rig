@@ -1,0 +1,43 @@
+{
+ "decode_tps": 186.94,
+ "prefill_tps": 9126.4,
+ "load_min": 2.0,
+ "legs": {
+  "q4_tc_st": {
+   "est_min": 28,
+   "basis": "comparator Q6_K st-on 899 items, 271610 completion tokens / 186.9 decode tok/s + 535126 prompt tokens / 9126 prefill tok/s + 2.0 min load"
+  },
+  "q4_tc_s5": {
+   "est_min": 20,
+   "basis": "comparator Q6_K s5-on 100 entries, 196253 completion tokens / 186.9 decode tok/s + 2.0 min load (prefill ignored: cache_prompt on)"
+  },
+  "q4_agent": {
+   "est_min": 46,
+   "basis": "c1 comparator wall_s_total 2575.5 s (30 tasks, Hermes 9bda188) + 3 min load; UNVERIFIED for Qwen4 decode"
+  },
+  "cmp_agent": {
+   "est_min": 46,
+   "basis": "same as q4_agent: the c1 row itself (same bolt build cd0a5b6a1), 30 tasks, wall_s_total 2575.5 s + 3 min"
+  },
+  "q4_gpqa": {
+   "est_min": 111,
+   "basis": "comparator think-on gpqa 198 items, 1215233 completion tokens / 186.9 decode tok/s + 2.0 min"
+  },
+  "q4_aime": {
+   "est_min": 47,
+   "basis": "comparator aime 2026 30 problems, 498297 completion tokens / 186.9 decode tok/s + 2.0 min"
+  },
+  "q4_board5": {
+   "est_min": 94,
+   "basis": "comparator elapsed_s of hellaswag+arc+humaneval+gsm8k = 5595 s (mmlu elapsed not recorded: UNVERIFIED, adds to this). Q6_K board ran on another engine build"
+  },
+  "q4_speed": {
+   "est_min": 20,
+   "basis": "PROVISIONAL: about 15 server starts (2 cold 23 GB loads not measured) + 256-token decodes + depth prefills at the smoke prefill rate"
+  },
+  "q4_fit": {
+   "est_min": 20,
+   "basis": "PROVISIONAL: smoke fit ran 2 points at 3.0 s load; the full ladder is not run in smoke"
+  }
+ }
+}

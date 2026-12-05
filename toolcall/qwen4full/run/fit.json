@@ -1,0 +1,328 @@
+{
+ "note": "own llama-server per ladder point, -ngl 99 -fa on --fit off, maker layout flags, ~6k-token prefill + 16 decoded; a point is ok when the reply came back. not a full-context fill.",
+ "card_total_mib": 32607,
+ "kv": {
+  "f16": {
+   "ceiling_ctx": 262144,
+   "first_fail_ctx": null,
+   "complete": true,
+   "points": [
+    {
+     "ctx": 8192,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 22932,
+     "card_peak_mib": 22942
+    },
+    {
+     "ctx": 12288,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 23036,
+     "card_peak_mib": 23046
+    },
+    {
+     "ctx": 16384,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 23140,
+     "card_peak_mib": 23150
+    },
+    {
+     "ctx": 20480,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 23244,
+     "card_peak_mib": 23254
+    },
+    {
+     "ctx": 24576,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 23348,
+     "card_peak_mib": 23358
+    },
+    {
+     "ctx": 28672,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 23452,
+     "card_peak_mib": 23462
+    },
+    {
+     "ctx": 32768,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 23568,
+     "card_peak_mib": 23578
+    },
+    {
+     "ctx": 40960,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 23804,
+     "card_peak_mib": 23814
+    },
+    {
+     "ctx": 49152,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 24042,
+     "card_peak_mib": 24052
+    },
+    {
+     "ctx": 57344,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 24278,
+     "card_peak_mib": 24288
+    },
+    {
+     "ctx": 65536,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 24514,
+     "card_peak_mib": 24524
+    },
+    {
+     "ctx": 81920,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 24988,
+     "card_peak_mib": 24998
+    },
+    {
+     "ctx": 98304,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 25462,
+     "card_peak_mib": 25472
+    },
+    {
+     "ctx": 114688,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 25934,
+     "card_peak_mib": 25944
+    },
+    {
+     "ctx": 131072,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 26408,
+     "card_peak_mib": 26418
+    },
+    {
+     "ctx": 196608,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 28300,
+     "card_peak_mib": 28310
+    },
+    {
+     "ctx": 262144,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 30194,
+     "card_peak_mib": 30204
+    }
+   ],
+   "method": "own llama-server per point, -ngl 99 -fa on --fit off -c N + maker layout flags, ~6k-token prefill + 16 decoded, per-pid VRAM peak, RSS and page cache"
+  },
+  "q8_0": {
+   "ceiling_ctx": 262144,
+   "first_fail_ctx": null,
+   "complete": true,
+   "points": [
+    {
+     "ctx": 8192,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 22848,
+     "card_peak_mib": 22858
+    },
+    {
+     "ctx": 12288,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 22904,
+     "card_peak_mib": 22914
+    },
+    {
+     "ctx": 16384,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 22962,
+     "card_peak_mib": 22972
+    },
+    {
+     "ctx": 20480,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 23036,
+     "card_peak_mib": 23046
+    },
+    {
+     "ctx": 24576,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 23076,
+     "card_peak_mib": 23086
+    },
+    {
+     "ctx": 28672,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 23140,
+     "card_peak_mib": 23150
+    },
+    {
+     "ctx": 32768,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 23210,
+     "card_peak_mib": 23220
+    },
+    {
+     "ctx": 40960,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 23354,
+     "card_peak_mib": 23364
+    },
+    {
+     "ctx": 49152,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 23496,
+     "card_peak_mib": 23506
+    },
+    {
+     "ctx": 57344,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 23640,
+     "card_peak_mib": 23650
+    },
+    {
+     "ctx": 65536,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 23782,
+     "card_peak_mib": 23792
+    },
+    {
+     "ctx": 81920,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 24068,
+     "card_peak_mib": 24078
+    },
+    {
+     "ctx": 98304,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 24354,
+     "card_peak_mib": 24364
+    },
+    {
+     "ctx": 114688,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 24638,
+     "card_peak_mib": 24648
+    },
+    {
+     "ctx": 131072,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 24926,
+     "card_peak_mib": 24936
+    },
+    {
+     "ctx": 196608,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 26068,
+     "card_peak_mib": 26078
+    },
+    {
+     "ctx": 262144,
+     "ok": true,
+     "load_s": 3.0,
+     "prompt_tokens": 6000,
+     "decoded": 16,
+     "vram_peak_mib": 27212,
+     "card_peak_mib": 27222
+    }
+   ],
+   "method": "own llama-server per point, -ngl 99 -fa on --fit off -c N + maker layout flags, ~6k-token prefill + 16 decoded, per-pid VRAM peak, RSS and page cache"
+  }
+ }
+}

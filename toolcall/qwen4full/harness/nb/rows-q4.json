@@ -1,0 +1,43 @@
+{
+ "version": "q4full-2026-12-04",
+ "note": "Qwen4-35B-A3B UD-Q4_K_M rows for item 9e0 (own rows file; the L1 C1 rows.json and the nb43 rows are untouched). Same 30 frozen tasks, same harness code, Hermes pin as the agenttest PREREG, -c 65536. Row order = run order; the q8_0 row runs only when f16 is NOFIT at 65536.",
+ "ctx": 65536,
+ "rows": [
+  {
+   "slug": "qwen4-35b-a3b-ud-q4km-f16",
+   "label": "Qwen4-35B-A3B UD-Q4_K_M (f16 KV)",
+   "family": "Qwen4",
+   "path": "qwen4-35b-a3b/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+   "bytes": 23664328800,
+   "arch": "qwen4exp",
+   "est_min": 40,
+   "tier_hyp": 32,
+   "temp": 1.0,
+   "top_p": 0.95,
+   "top_k": 20,
+   "min_p": 0.0,
+   "moe_ladder": "-",
+   "sampling_source": "https://huggingface.co/Qwen/Qwen4-35B-A3B (thinking-mode defaults: temp 1.0, top_p 0.95, top_k 20, min_p 0.0; fetched 2026-12-04, copied from /opt/data/tmp-scripts/q4full/hf/README note). Applied as explicit server flags, checked against /props before the first task.",
+   "why_here": "challenger file of the full pass: same 30 frozen tasks, same Hermes pin field, -c 65536; the comparator row is Qwen3.8-27B Q6_K (f16).",
+   "tier_hyp_basis": "UNVERIFIED: the fit leg decides f16 vs q8_0 for -c 65536; the row runs if it fits, else NOFIT is recorded and the q8_0 row runs."
+  },
+  {
+   "slug": "qwen4-35b-a3b-ud-q4km-q8kv",
+   "label": "Qwen4-35B-A3B UD-Q4_K_M (q8_0 K+V KV)",
+   "family": "Qwen4",
+   "path": "qwen4-35b-a3b/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+   "bytes": 23664328800,
+   "arch": "qwen4exp",
+   "est_min": 40,
+   "tier_hyp": 32,
+   "temp": 1.0,
+   "top_p": 0.95,
+   "top_k": 20,
+   "min_p": 0.0,
+   "moe_ladder": "-",
+   "sampling_source": "https://huggingface.co/Qwen/Qwen4-35B-A3B (thinking-mode defaults: temp 1.0, top_p 0.95, top_k 20, min_p 0.0; fetched 2026-12-04, copied from /opt/data/tmp-scripts/q4full/hf/README note). Applied as explicit server flags, checked against /props before the first task.",
+   "why_here": "challenger file of the full pass: same 30 frozen tasks, same Hermes pin field, -c 65536; the comparator row is Qwen3.8-27B Q6_K (f16).",
+   "tier_hyp_basis": "UNVERIFIED: the fit leg decides f16 vs q8_0 for -c 65536; the row runs if it fits, else NOFIT is recorded and the q8_0 row runs."
+  }
+ ]
+}

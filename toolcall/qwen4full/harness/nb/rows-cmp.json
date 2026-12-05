@@ -1,0 +1,25 @@
+{
+ "version": "q4full-rev2-A2",
+ "note": "comparator agent row for cmp_agent (A2); the c1 row stays as context only",
+ "ctx": 65536,
+ "rows": [
+  {
+   "slug": "qwen38-27b-q6k-fresh",
+   "label": "Qwen3.8-27B Q6_K fresh row (bolt cd0a5b6a1, same Hermes build as Qwen4)",
+   "family": "Qwen3.8",
+   "path": "qwen38-27b/Qwen3.8-27B-Q6_K.gguf",
+   "bytes": 22884408288,
+   "arch": "qwen35-dense (c1 row, see c1 row-meta)",
+   "est_min": 46,
+   "tier_hyp": 32,
+   "temp": 1.0,
+   "top_p": 0.95,
+   "top_k": 20,
+   "min_p": 0.0,
+   "moe_ladder": "-",
+   "sampling_source": "c1 row-meta.json sampling_flags (~/agenttest-v2/results/c1/qwen38-27b-q6k/row-meta.json), read 2026-12-04",
+   "why_here": "A2 change 2: the served-slot agent pair. same 30 frozen tasks, same installed Hermes build, -c 65536, no layout flags, c1 engine build",
+   "effort": "unset (as the c1 row; the effort probe decides and is recorded in row-meta)"
+  }
+ ]
+}

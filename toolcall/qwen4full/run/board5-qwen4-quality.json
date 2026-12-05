@@ -1,0 +1,22 @@
+{
+  "mmlu": {
+    "score": 83.1,
+    "metric": "acc"
+  },
+  "arc_challenge": {
+    "score": 95.56,
+    "metric": "acc"
+  },
+  "hellaswag": {
+    "score": 93.59,
+    "metric": "acc"
+  },
+  "humaneval": {
+    "score": 89.02,
+    "metric": "pass@1"
+  },
+  "gsm8k": {
+    "score": 93.48,
+    "metric": "exact_match"
+  }
+}

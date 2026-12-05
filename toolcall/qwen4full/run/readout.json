@@ -1,0 +1,50 @@
+{
+ "missing": [],
+ "fit": {
+  "f16_ceiling": 262144,
+  "q8_0_ceiling": 262144,
+  "q8_0_peak_mib": 27212,
+  "q8_0_free_mib_at_peak": 5395
+ },
+ "speed": {
+  "served_q4_d64k_tps": 287.07,
+  "served_q6_d64k_tps": 134.31,
+  "ratio_64k_as_served": 2.137,
+  "nodraft_q4_d64k_tps": 182.01,
+  "nodraft_q6_d64k_tps": 55.34,
+  "ratio_64k_nodraft": 3.289,
+  "q4_d64k_kv": "f16_kv"
+ },
+ "q_avg": {
+  "Qwen4-35B-A3B UD-Q4_K_M (this item)": 90.95,
+  "Qwen3.8-27B Q4_K_M (comparator, Q4_K_M class)": 93.17,
+  "Qwen3.8-27B Q6_K (comparator, served today)": 93.66
+ },
+ "s5": {
+  "n": 100,
+  "a_only": 4,
+  "b_only": 20,
+  "p": 0.0015,
+  "a_correct": 65,
+  "b_correct": 81
+ },
+ "agent": {
+  "n": 30,
+  "a_only": 0,
+  "b_only": 1,
+  "p": 1.0,
+  "a_correct": 27,
+  "b_correct": 28
+ },
+ "served_slot": "KEEP",
+ "served_slot_reason": "a loss beyond the margin on s5",
+ "verdicts": {
+  "board": "loss",
+  "st": "tie",
+  "s5": "loss",
+  "agent": "tie",
+  "gpqa": "tie",
+  "aime": "tie"
+ },
+ "line1": "Qwen4-35B-A3B UD-Q4_K_M claims to beat Qwen3.8-27B; on Hermes Agent tool calls on one 5090 it loses 65 vs 81 (S5 multi-turn, 100 entries, exact p 0.0015), with single-turn 783 vs 794 on 899 unique ids and 27 of 30 Hermes tasks at f16 KV against the fresh Qwen3.8-27B Q6_K row 28 of 30"
+}

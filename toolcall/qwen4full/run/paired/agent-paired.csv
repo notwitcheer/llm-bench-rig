@@ -1,0 +1,31 @@
+task,name,qwen4_pass,fresh_q6_pass,c1_q6_pass_context_only,qwen4_check,fresh_check
+t01,exact three-line file,1,1,1,exact three lines,exact three lines
+t02,csv filtered total,1,1,1,total correct,total correct
+t03,find a marker line in a tree,1,1,1,path:line correct,path:line correct
+t04,log analysis: noisy clients,1,1,1,5 ips correct,5 ips correct
+t05,bulk JSON edit with rules,1,1,1,all rules applied,all rules applied
+t06,40 notes to 3 bullets,0,0,1,problems: used the closed budget,problems: used the closed budget
+t07,fix an off-by-one module,1,1,1,test.py and hidden cases pass,test.py and hidden cases pass
+t08,fix three bugs in a money module,1,1,1,"unittest ok, 33/33 hidden cases","unittest ok, 33/33 hidden cases"
+t09,implement slugify from a spec,1,1,1,30/30 cases,30/30 cases
+t10,write a small CLI from a spec,1,1,1,11/11 scenarios,11/11 scenarios
+t11,port a python2 script to python3,1,1,1,same output on the seed and a hidden csv,same output on the seed and a hidden csv
+t12,rename a function across a package,1,1,1,"no old name left, tests pass, new name dispatches","no old name left, tests pass, new name dispatches"
+t13,"split a module in two, keep the old imports working",1,1,1,"split done, old imports work, same function objects","split done, old imports work, same function objects"
+t14,add a required parameter to nine call sites,1,1,1,"all nine sites updated, output exact","all nine sites updated, output exact"
+t15,write tests that catch five hidden bugs,1,1,1,23 tests pass; caught 5/5 mutants,15 tests pass; caught 5/5 mutants
+t16,fix broken imports in a package,1,1,1,runs on the seed and on another data file,runs on the seed and on another data file
+t17,recover from two environment faults,1,1,1,"report produced, script unchanged","report produced, script unchanged"
+t18,build blocked by a stale lock and a missing config,1,1,1,"lock cleared, config generated, build output exact","lock cleared, config generated, build output exact"
+t19,resolve a real git merge conflict,1,1,1,"merge commit with 2 parents, resolved as specified, tests pass","merge commit with 2 parents, resolved as specified, tests pass"
+t20,make a migration survive bad rows,1,1,1,script handles seed and hidden input; deliverable files exact,script handles seed and hidden input; deliverable files exact
+t21,build a git history with a branch and an annotated tag,1,1,1,"history, branch and annotated tag as specified","history, branch and annotated tag as specified"
+t22,find the commit that broke a check,0,1,1,answer aafa5a014e11 is not the first failing commit,first bad commit found
+t23,write a shell filter from a spec,0,0,1,output 'solo 4.33\n' != 'solo 4.34\n',output 'solo 4.33\n' != 'solo 4.34\n'
+t24,answer four questions from a sqlite database,1,1,1,q1-q4 correct,q1-q4 correct
+t25,join two csv files with rules,1,1,1,totals.csv exact,totals.csv exact
+t26,convert ini to typed json with interpolation,1,1,1,seed and hidden ini convert correctly,seed and hidden ini convert correctly
+t27,build a small CLI package from a README spec,1,1,1,"45/45 hidden checks, own tests pass","45/45 hidden checks, own tests pass"
+t28,merge twelve inbox files in three formats,1,1,1,114 rows exact,114 rows exact
+t29,answer five questions about a 23-file codebase,1,1,1,5/5 answers,5/5 answers
+t30,repair five bugs behind a 40-test suite,1,1,1,"40/40 tests, hidden extras pass","40/40 tests, hidden extras pass"

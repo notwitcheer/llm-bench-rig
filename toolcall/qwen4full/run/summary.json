@@ -1,0 +1,119 @@
+{
+ "item": "9d2z-qwen4-35b-fullpass",
+ "subject": "Qwen4-35B-A3B UD-Q4_K_M (file 1 of 2, 23,664,328,800 B) on one RTX 5090, llama.cpp master 72a780e6a (build 12974)",
+ "comparator": "Qwen3.8-27B Q6_K (served today; single file, 22,884,408,288 B)",
+ "queue_item_md5": "073a45971fefd46ee4ceaa973802b79a",
+ "prereg_sha256": "6555ad432f4fafdb35c2aa674362ac5ba659be901a878b3d4f45816c2ee4a3ea",
+ "blocks": [
+  "fri 2026-12-04 14:10:08 to 17:07:18 Paris (block 1: fit, speed, tc_st, tc_s5, agent, cmp_agent, board5, gpqa)",
+  "sat 2026-12-05 03:41:59 to 04:06:58 Paris (block 2: aime)"
+ ],
+ "served_slot_word": "KEEP",
+ "served_slot_reason": "a loss beyond the margin on s5",
+ "legs": {
+  "fit": {
+   "ceiling_ctx_f16": 262144,
+   "ceiling_ctx_q8_0": 262144,
+   "first_fail": null,
+   "q8_0_card_peak_mib_at_262144": 27222,
+   "q8_0_vram_proc_peak_mib_at_262144": 27212,
+   "f16_card_peak_mib_at_262144": 30204,
+   "method": "load + ~6k prefill + 16 decoded per ladder point"
+  },
+  "speed_as_served_d64k": {
+   "qwen4_f16_mtp2_tps": 287.07,
+   "q6_f16_mtp2_tps": 134.31,
+   "ratio": 2.137,
+   "qwen4_acceptance": 0.8511,
+   "q6_acceptance": 1.0,
+   "text_sha_shared_64k": "23fcb03198d985f0"
+  },
+  "speed_nodraft_d64k": {
+   "qwen4_f16_tps": 182.01,
+   "q6_f16_tps": 55.34,
+   "ratio": 3.289
+  },
+  "speed_nodraft_by_depth_qwen4_f16": {
+   "d0": 195.85,
+   "d8k": 199.04,
+   "d32k": 191.12,
+   "d64k": 182.01
+  },
+  "tc_single_turn": {
+   "unique_ids": 899,
+   "qwen4": 783,
+   "q6": 794,
+   "diff_pts": -1.22,
+   "margin_pts": 2.5,
+   "discordant_qwen4_only": 34,
+   "discordant_q6_only": 45,
+   "exact_p": 0.2604,
+   "verdict": "tie"
+  },
+  "tc_s5": {
+   "entries": 100,
+   "qwen4": 65,
+   "q6": 81,
+   "discordant_qwen4_only": 4,
+   "discordant_q6_only": 20,
+   "exact_p": 0.0015,
+   "verdict": "loss"
+  },
+  "agent_hermes_30_tasks": {
+   "qwen4_f16": 27,
+   "q6_fresh_row": 28,
+   "discordant_qwen4_only": 0,
+   "discordant_q6_only": 1,
+   "exact_p": 1.0,
+   "lead": -1,
+   "margin_tasks": 3,
+   "verdict": "tie",
+   "hermes_build": "caafe5389ae5 (v0.22.5+17312.gcaafe53) for both rows"
+  },
+  "agent_context_only_c1_row": {
+   "q6_pass": 30,
+   "hermes_build": "9bda188 (v0.22.2+2756)",
+   "engine": "bolt cd0a5b6a1 (build 11668)"
+  },
+  "board5_think_off": {
+   "qwen4_qavg": 90.95,
+   "q6_qavg": 93.66,
+   "delta": -2.71,
+   "margin": 1.2,
+   "verdict": "loss",
+   "note": "not a served-slot leg; q_avg of the Q4_K_M comparator (93.17) taken from the readout, not re-derived here"
+  },
+  "gpqa_think_on_16384": {
+   "items": 198,
+   "qwen4": 161,
+   "q6": 157,
+   "discordant_qwen4_only": 16,
+   "discordant_q6_only": 12,
+   "exact_p": 0.5716,
+   "verdict": "tie",
+   "qwen4_capped": 24,
+   "q6_at_cap_by_token_count": 43
+  },
+  "aime2026_think_on_32768": {
+   "problems": 30,
+   "qwen4": 25,
+   "q6": 25,
+   "discordant_qwen4_only": 2,
+   "discordant_q6_only": 2,
+   "exact_p": 1.0,
+   "verdict": "tie",
+   "qwen4_capped": 4,
+   "q6_capped": 7
+  }
+ },
+ "recount_checks": "every leg recounted from the per-item or per-entry result files; all match readout.json and the status note",
+ "sources_relative_to_capsule_home": [
+  "voxel-stage/q4full/readout/readout.json",
+  "benchmark-rig/results/qwen4-35b-a3b-ud-q4-k-m/{fit,speed.json,quality.json}",
+  "benchmark-rig/results/toolcall-v1/{qwen4-35b-a3b-ud-q4-k-m,qwen3-8-27b-q6-k}-{st-on/items.jsonl,s5-on/multi_turn.jsonl}",
+  "agenttest-v2/results/q4full/{qwen4-35b-a3b-ud-q4km-f16,qwen38-27b-q6k-fresh}/t*.result.json",
+  "agenttest-v2/results/c1/qwen38-27b-q6k/t*.result.json",
+  "benchmark-rig/results/qwen4-35b-a3b-ud-q4-k-m-thinkon/gpqa_progress.json; benchmark-rig/results/qwen3-8-27b-q6-k-thinkon-rerun/gpqa_progress.json",
+  "benchmark-rig/results/qwen4-35b-a3b-ud-q4-k-m-matharena-32k/ma_aime_2026_progress.json; benchmark-rig/results/qwen3-8-27b-q6-k-matharena-32k/ma_aime_2026_detail.json"
+ ]
+}
