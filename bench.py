@@ -4,11 +4,13 @@ import json
 import sys
 import threading
 from pathlib import Path
+from typing import cast
 
 from lib.config import load_config, get
 from lib.meta import extract_metadata, save_metadata
 from lib.offload import resolve_offload
-from lib.gpu import get_vram_used_mib
+from lib.gpu import get_gpu_stats, get_vram_used_mib
+from lib.inference_diagnostics import build_run_diagnostics, read_swap_io
 from lib.speed_llama import run_llama_bench
 from lib.speed_vllm import run_vllm_bench
 from lib.quality import run_quality_bench
@@ -90,8 +92,10 @@ def run_benchmark(model_path: str, speed_only: bool = False, quality_only: bool 
 
 def _run_speed(model_path, engine, meta, out_dir, progress, offload=None):
     offload = offload or {}
-    print("[speed] Measuring VRAM before load...")
-    vram_before = get_vram_used_mib()
+    print("[speed] Measuring VRAM and swap I/O before load...")
+    gpu_before = get_gpu_stats()
+    vram_before = gpu_before["vram_used_mib"]
+    swap_before = read_swap_io()
     progress.update("speed_init", 5)
 
     if engine == "llama.cpp":
@@ -120,6 +124,33 @@ def _run_speed(model_path, engine, meta, out_dir, progress, offload=None):
     speed_results["vram_peak_mib"] = max(vram_peak, vram_after)
     speed_results["vram_idle_mib"] = speed_results["vram_peak_mib"]
     speed_results["engine"] = engine
+
+    ngl_override = offload.get("n_gpu_layers")
+    intentional_cpu_offload = (
+        (offload.get("n_cpu_moe") or 0) > 0
+        or (ngl_override is not None and ngl_override != get("speed.n_gpu_layers", 99))
+    )
+    tg = speed_results.get("tg128") or speed_results.get("tg64") or {}
+    active_weights = cast(dict[str, float], get("roofline.active_weight_gib", {}) or {})
+    bandwidth = cast(float | None, get("hardware.memory_bandwidth_gib_s"))
+    active_weight = active_weights.get(meta["slug"])
+    runtime = speed_results.get("runtime") or {}
+    speed_results["diagnostics"] = build_run_diagnostics(
+        weight_file_gib=speed_results.get("model_size_gib") or meta.get("size_gib"),
+        vram_before_mib=vram_before,
+        vram_peak_mib=speed_results["vram_peak_mib"],
+        vram_total_mib=gpu_before["vram_total_mib"],
+        swap_before=swap_before,
+        swap_after=read_swap_io(),
+        intentional_cpu_offload=intentional_cpu_offload,
+        cpu_offload_detected=runtime.get("cpu_offload_detected"),
+        measured_decode_tps=tg.get("tokens_per_sec"),
+        memory_bandwidth_gib_s=float(bandwidth) if bandwidth is not None else None,
+        active_weight_gib=float(active_weight) if active_weight is not None else None,
+    )
+    print(f"[speed] Constraint: {speed_results['diagnostics']['constraint']}")
+    for warning in speed_results["diagnostics"]["warnings"]:
+        print(f"[speed] Diagnostic: {warning}")
 
     speed_file = out_dir / "speed.json"
     with open(speed_file, "w") as f:

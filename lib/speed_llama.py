@@ -84,6 +84,34 @@ def parse_llama_bench_output(raw: str) -> dict:
     results["backend"] = backend
     return results
 
+def parse_llama_runtime(raw: str) -> dict:
+    """Extract actual layer placement from llama.cpp's load log, when printed."""
+    matches = list(re.finditer(
+        r"offloaded\s+(\d+)\s*/\s*(\d+)\s+layers?\s+to\s+GPU",
+        raw,
+        flags=re.IGNORECASE,
+    ))
+    if not matches:
+        return {
+            "layers_to_gpu": None,
+            "layers_total": None,
+            "cpu_offload_detected": None,
+            "offload_evidence": None,
+        }
+    match = matches[-1]
+    gpu_layers, total_layers = int(match.group(1)), int(match.group(2))
+    line_start = raw.rfind("\n", 0, match.start()) + 1
+    next_newline = raw.find("\n", match.end())
+    line_end = next_newline if next_newline >= 0 else len(raw)
+    line = raw[line_start:line_end].strip()
+    return {
+        "layers_to_gpu": gpu_layers,
+        "layers_total": total_layers,
+        "cpu_offload_detected": gpu_layers < total_layers,
+        "offload_evidence": line,
+    }
+
+
 # NOTE: bench.py wires per-model offload into run_llama_bench in Task 4 of the plan.
 def run_llama_bench(model_path: str, n_cpu_moe: int | None = None,
                     n_gpu_layers: int | None = None) -> dict:
@@ -91,4 +119,6 @@ def run_llama_bench(model_path: str, n_cpu_moe: int | None = None,
     result = subprocess.run(cmd, capture_output=True, text=True, timeout=900)
     if result.returncode != 0:
         raise RuntimeError(f"llama-bench failed: {result.stderr}")
-    return parse_llama_bench_output(result.stdout)
+    results = parse_llama_bench_output(result.stdout)
+    results["runtime"] = parse_llama_runtime(result.stdout + "\n" + result.stderr)
+    return results

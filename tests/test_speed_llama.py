@@ -1,6 +1,11 @@
 import pytest
 from pathlib import Path
-from lib.speed_llama import parse_llama_bench_output, build_bench_command
+from lib.speed_llama import (
+    build_bench_command,
+    parse_llama_bench_output,
+    parse_llama_runtime,
+    run_llama_bench,
+)
 
 FIXTURE = Path(__file__).parent / "fixtures" / "llama-bench-output.txt"
 
@@ -43,6 +48,34 @@ def test_build_bench_command_cpu_moe_zero_is_included():
     cmd = build_bench_command("/m/model.gguf", n_cpu_moe=0)
     assert "--n-cpu-moe" in cmd
     assert cmd[cmd.index("--n-cpu-moe") + 1] == "0"
+
+def test_parse_llama_runtime_detects_actual_partial_offload():
+    result = parse_llama_runtime("llm_load_tensors: offloaded 31/41 layers to GPU\n")
+    assert result["layers_to_gpu"] == 31
+    assert result["layers_total"] == 41
+    assert result["cpu_offload_detected"] is True
+    assert result["offload_evidence"] == "llm_load_tensors: offloaded 31/41 layers to GPU"
+
+
+def test_parse_llama_runtime_accepts_full_gpu_and_unknown():
+    full = parse_llama_runtime("llm_load_tensors: offloaded 41/41 layers to GPU\n")
+    assert full["cpu_offload_detected"] is False
+    unknown = parse_llama_runtime("older llama.cpp build with no layer line\n")
+    assert unknown["cpu_offload_detected"] is None
+    assert unknown["offload_evidence"] is None
+
+
+def test_run_llama_bench_keeps_runtime_offload_evidence(monkeypatch):
+    class Result:
+        returncode = 0
+        stdout = FIXTURE.read_text()
+        stderr = "llm_load_tensors: offloaded 31/41 layers to GPU\n"
+
+    monkeypatch.setattr("lib.speed_llama.subprocess.run", lambda *a, **k: Result())
+    result = run_llama_bench("/m/model.gguf")
+    assert result["runtime"]["cpu_offload_detected"] is True
+    assert result["runtime"]["layers_to_gpu"] == 31
+
 
 FIXTURE_CPUMOE = Path(__file__).parent / "fixtures" / "llama-bench-cpumoe.txt"
 

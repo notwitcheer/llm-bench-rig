@@ -33,6 +33,14 @@ hardware:
   ram: "64GB DDR5"
   os: "Ubuntu 24.04 LTS"
   cuda: "12.8"
+  # Optional. Use binary GiB/s, not the vendor's decimal GB/s.
+  # memory_bandwidth_gib_s: 1668.9
+
+# Optional per-slug active bytes read during decode. Leave a MoE/hybrid entry
+# absent until that number is known; total GGUF size is not a substitute.
+# roofline:
+#   active_weight_gib:
+#     example-model-q4_k_m: 20.6
 
 agentic:
   system_prompt: ./data/agentic/hermes_system_prompt.txt
