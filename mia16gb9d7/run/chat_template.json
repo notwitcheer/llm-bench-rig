@@ -1,0 +1,17 @@
+{
+ "ctx_tokens": {
+  "ctx_131072": 131089,
+  "ctx_262144": 262171,
+  "ctx_32768": 32788,
+  "ctx_65536": 65548,
+  "ctx_8192": 8218
+ },
+ "max_allowed_prompt_tokens": 265984,
+ "passed": true,
+ "pinned_transformers": "5.27.0",
+ "short_tokens": 36,
+ "tool_name_in_rendered": true,
+ "tool_tokens": 187,
+ "transformers_version": "5.27.0",
+ "verdict": "PASS"
+}

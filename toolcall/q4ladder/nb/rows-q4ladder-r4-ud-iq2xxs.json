@@ -1,0 +1,43 @@
+{
+ "version": "9d5-q4ladder-2026-12-07",
+ "note": "9d5 rung q4ladder-r4-ud-iq2xxs: same 30 frozen tasks and harness as the 9d2z rows (rows-q4.json), file swapped. Rung-specific slugs; baseline row not re-run.",
+ "ctx": 65536,
+ "rows": [
+  {
+   "slug": "q4ladder-r4-ud-iq2xxs-f16",
+   "label": "Qwen4-35B-A3B UD-IQ2_XXS (unsloth) (f16 KV)",
+   "family": "Qwen4",
+   "path": "qwen4-35b-a3b/ladder/UD-IQ2_XXS/Qwen4-35B-A3B-UD-IQ2_XXS-00001-of-00002.gguf",
+   "bytes": 11876524128,
+   "arch": "qwen4exp",
+   "est_min": 40,
+   "tier_hyp": 32,
+   "temp": 1.0,
+   "top_p": 0.95,
+   "top_k": 20,
+   "min_p": 0.0,
+   "moe_ladder": "-",
+   "sampling_source": "https://huggingface.co/Qwen/Qwen4-35B-A3B (thinking-mode defaults: temp 1.0, top_p 0.95, top_k 20, min_p 0.0; fetched 2026-12-04). Applied as explicit server flags, checked against /props before the first task.",
+   "why_here": "9d5 ladder rung: same 30 frozen tasks, same Hermes pin, -c 65536; comparator is not re-run in the ladder.",
+   "tier_hyp_basis": "UNVERIFIED: the fit leg decides f16 vs q8_0 for -c 65536; the row runs if it fits, else NOFIT is recorded and the q8_0 row runs."
+  },
+  {
+   "slug": "q4ladder-r4-ud-iq2xxs-q8kv",
+   "label": "Qwen4-35B-A3B UD-IQ2_XXS (unsloth) (q8_0 K+V KV)",
+   "family": "Qwen4",
+   "path": "qwen4-35b-a3b/ladder/UD-IQ2_XXS/Qwen4-35B-A3B-UD-IQ2_XXS-00001-of-00002.gguf",
+   "bytes": 11876524128,
+   "arch": "qwen4exp",
+   "est_min": 40,
+   "tier_hyp": 32,
+   "temp": 1.0,
+   "top_p": 0.95,
+   "top_k": 20,
+   "min_p": 0.0,
+   "moe_ladder": "-",
+   "sampling_source": "https://huggingface.co/Qwen/Qwen4-35B-A3B (thinking-mode defaults: temp 1.0, top_p 0.95, top_k 20, min_p 0.0; fetched 2026-12-04). Applied as explicit server flags, checked against /props before the first task.",
+   "why_here": "9d5 ladder rung: same 30 frozen tasks, same Hermes pin, -c 65536; comparator is not re-run in the ladder.",
+   "tier_hyp_basis": "UNVERIFIED: the fit leg decides f16 vs q8_0 for -c 65536; the row runs if it fits, else NOFIT is recorded and the q8_0 row runs."
+  }
+ ]
+}

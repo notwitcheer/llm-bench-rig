@@ -1,0 +1,49 @@
+{
+ "cache_quant_bits": 4,
+ "cache_size_tokens": 266240,
+ "cap_gb_requested": 16,
+ "cap_requested_by_budget": true,
+ "exllamav3_commit": "7664d484e0f44d15c65bf1b89259649b185ebd4c",
+ "expected_card_min": 137,
+ "legs": [
+  {
+   "budget_min": 12,
+   "leg": "startup"
+  },
+  {
+   "budget_min": 4,
+   "leg": "short_text"
+  },
+  {
+   "budget_min": 6,
+   "leg": "tool_call"
+  },
+  {
+   "budget_min": 10,
+   "leg": "ctx_8192"
+  },
+  {
+   "budget_min": 15,
+   "leg": "ctx_32768"
+  },
+  {
+   "budget_min": 20,
+   "leg": "ctx_65536"
+  },
+  {
+   "budget_min": 30,
+   "leg": "ctx_131072"
+  },
+  {
+   "budget_min": 40,
+   "leg": "ctx_262144"
+  }
+ ],
+ "model_repo": "Mia-AiLab/Qwen4-35B-A3B-EXL3-16GB",
+ "model_revision": "7bcdef51fda6862f8fbf13c7f3f2928d0b5c5ad5",
+ "mtp": true,
+ "note": "budgets are pre-registered estimates, UNVERIFIED until the run",
+ "predecessor": "9d4 HARNESS (master 1a572759cac402190a9a2b4e0d2cd0bed08c0896); 9d6 HARNESS (dev, missing transformers)",
+ "server": null,
+ "worst_case_card_min": 179
+}

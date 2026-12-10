@@ -1,0 +1,16 @@
+{
+ "admitted": true,
+ "bits": 3,
+ "config_class": "Qwen4MoeVLConfig",
+ "config_json_sha256": "6f92b50fdb4b755f9908859c9fb68fe0c67b11c1a8ec5f2aea22c3616197694e",
+ "dev_feature_gated_residual_load_proj": true,
+ "exllamav3_commit": "7664d484e0f44d15c65bf1b89259649b185ebd4c",
+ "exllamav3_predecessor_9d4_not_used": "1a572759cac402190a9a2b4e0d2cd0bed08c0896",
+ "expert_bpw": 2.6667,
+ "head_bits": 6,
+ "model_architectures": [
+  "Qwen4MoeForConditionalGeneration"
+ ],
+ "model_class": "Qwen4MoeVLModel",
+ "quant_method": "exl3"
+}

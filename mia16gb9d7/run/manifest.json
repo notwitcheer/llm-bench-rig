@@ -1,0 +1,60 @@
+{
+ "written": "2026-12-08T13:46:55Z",
+ "phases": {
+  "preflight": {
+   "status": "done",
+   "detail": "shards=13 disk_floor=140G dev=7664d484e0f44d15c65bf1b89259649b185ebd4c transformers=5.27.0",
+   "at": "2026-12-08T13:47:02Z"
+  },
+  "admit": {
+   "status": "done",
+   "detail": "config admission ok",
+   "at": "2026-12-08T13:47:04Z"
+  },
+  "plan": {
+   "status": "done",
+   "detail": "plan written",
+   "at": "2026-12-08T13:47:04Z"
+  },
+  "analysis_tests": {
+   "status": "done",
+   "detail": "synthetic readout tests",
+   "at": "2026-12-08T13:47:04Z"
+  },
+  "api_tests": {
+   "status": "done",
+   "detail": "CPU API + tensor-key rule tests",
+   "at": "2026-12-08T13:47:04Z"
+  },
+  "tensor_keys": {
+   "status": "done",
+   "detail": "tensor-key preflight PASS (tensor_keys.json)",
+   "at": "2026-12-08T13:47:06Z"
+  },
+  "chat_template": {
+   "status": "done",
+   "detail": "unmocked hf_chat_template PASS (chat_template.json)",
+   "at": "2026-12-08T13:47:09Z"
+  },
+  "gpu_load": {
+   "status": "started",
+   "detail": "card 2 MiB used at start",
+   "at": "2026-12-08T13:47:14Z"
+  },
+  "legs": {
+   "status": "done",
+   "detail": "all legs recorded",
+   "at": "2026-12-08T13:47:52Z"
+  },
+  "readout": {
+   "status": "done",
+   "detail": "readout written",
+   "at": "2026-12-08T13:47:52Z"
+  },
+  "donald": {
+   "status": "note",
+   "detail": "no health ok on 8090 after run (state was active)",
+   "at": "2026-12-08T13:47:55Z"
+  }
+ }
+}

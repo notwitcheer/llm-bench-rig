@@ -1,0 +1,101 @@
+{
+ "cap": "NOT a 16 GB reproduction: measured peak 17872 MiB exceeds 16384 MiB, reported as a 32 GB run",
+ "cap_measured_peak_mib": 17872,
+ "cap_outcome": "over",
+ "cap_requested_by_budget": true,
+ "legs": {
+  "ctx_131072": {
+   "failure_class": "none",
+   "phase": "generate",
+   "status": "pass"
+  },
+  "ctx_262144": {
+   "failure_class": "none",
+   "phase": "generate",
+   "status": "pass"
+  },
+  "ctx_32768": {
+   "failure_class": "none",
+   "phase": "generate",
+   "status": "pass"
+  },
+  "ctx_65536": {
+   "failure_class": "none",
+   "phase": "generate",
+   "status": "pass"
+  },
+  "ctx_8192": {
+   "failure_class": "none",
+   "phase": "generate",
+   "status": "pass"
+  },
+  "short_text": {
+   "failure_class": "none",
+   "phase": "generate",
+   "status": "pass"
+  },
+  "startup": {
+   "failure_class": "none",
+   "phase": "load",
+   "status": "pass"
+  },
+  "tool_call": {
+   "failure_class": "none",
+   "phase": "generate",
+   "status": "pass"
+  }
+ },
+ "reason": "startup, short_text, tool_call and all ctx legs passed",
+ "summary": {
+  "ctx": {
+   "ctx_131072": {
+    "completed_prompt_tokens": 131089,
+    "new_tokens": 28,
+    "requested": 131072,
+    "status": "pass",
+    "total_s": 5.735,
+    "ttft_s": 5.627
+   },
+   "ctx_262144": {
+    "completed_prompt_tokens": 262171,
+    "new_tokens": 28,
+    "requested": 262144,
+    "status": "pass",
+    "total_s": 11.605,
+    "ttft_s": 11.486
+   },
+   "ctx_32768": {
+    "completed_prompt_tokens": 32788,
+    "new_tokens": 28,
+    "requested": 32768,
+    "status": "pass",
+    "total_s": 2.477,
+    "ttft_s": 1.917
+   },
+   "ctx_65536": {
+    "completed_prompt_tokens": 65548,
+    "new_tokens": 28,
+    "requested": 65536,
+    "status": "pass",
+    "total_s": 3.911,
+    "ttft_s": 3.792
+   },
+   "ctx_8192": {
+    "completed_prompt_tokens": 8218,
+    "new_tokens": 28,
+    "requested": 8192,
+    "status": "pass",
+    "total_s": 2.618,
+    "ttft_s": 1.597
+   }
+  },
+  "fail": 0,
+  "failure_classes": {},
+  "legs_recorded": 8,
+  "pass": 8,
+  "peak_vram_mib": 17872,
+  "wall_s_total": 31.08
+ },
+ "synthetic": false,
+ "verdict": "REPRODUCED ON 32 GB, NOT UNDER 16 GB"
+}

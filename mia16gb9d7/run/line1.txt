@@ -1,0 +1,1 @@
+REPRODUCED ON 32 GB, NOT UNDER 16 GB: 8 legs pass, 0 failed; NOT a 16 GB reproduction: measured peak 17872 MiB exceeds 16384 MiB, reported as a 32 GB run; startup, short_text, tool_call and all ctx legs passed

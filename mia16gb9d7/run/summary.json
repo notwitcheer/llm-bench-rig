@@ -1,0 +1,50 @@
+{
+ "ctx": {
+  "ctx_131072": {
+   "completed_prompt_tokens": 131089,
+   "new_tokens": 28,
+   "requested": 131072,
+   "status": "pass",
+   "total_s": 5.735,
+   "ttft_s": 5.627
+  },
+  "ctx_262144": {
+   "completed_prompt_tokens": 262171,
+   "new_tokens": 28,
+   "requested": 262144,
+   "status": "pass",
+   "total_s": 11.605,
+   "ttft_s": 11.486
+  },
+  "ctx_32768": {
+   "completed_prompt_tokens": 32788,
+   "new_tokens": 28,
+   "requested": 32768,
+   "status": "pass",
+   "total_s": 2.477,
+   "ttft_s": 1.917
+  },
+  "ctx_65536": {
+   "completed_prompt_tokens": 65548,
+   "new_tokens": 28,
+   "requested": 65536,
+   "status": "pass",
+   "total_s": 3.911,
+   "ttft_s": 3.792
+  },
+  "ctx_8192": {
+   "completed_prompt_tokens": 8218,
+   "new_tokens": 28,
+   "requested": 8192,
+   "status": "pass",
+   "total_s": 2.618,
+   "ttft_s": 1.597
+  }
+ },
+ "fail": 0,
+ "failure_classes": {},
+ "legs_recorded": 8,
+ "pass": 8,
+ "peak_vram_mib": 17872,
+ "wall_s_total": 31.08
+}

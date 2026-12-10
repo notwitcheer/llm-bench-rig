@@ -1,0 +1,137 @@
+{
+ "by_class": {
+  "Attention": {
+   "missing": 0,
+   "modules": 11,
+   "required": 0
+  },
+  "BlockSparseMLP": {
+   "missing": 0,
+   "modules": 41,
+   "required": 0
+  },
+  "Embedding": {
+   "missing": 0,
+   "modules": 1,
+   "required": 1
+  },
+  "ExpandStreams": {
+   "missing": 0,
+   "modules": 1,
+   "required": 0
+  },
+  "GatedDeltaNet": {
+   "missing": 0,
+   "modules": 30,
+   "required": 60
+  },
+  "GatedMLP": {
+   "missing": 0,
+   "modules": 41,
+   "required": 0
+  },
+  "GatedRMSNorm": {
+   "missing": 0,
+   "modules": 30,
+   "required": 30
+  },
+  "GatedResidual": {
+   "missing": 0,
+   "modules": 84,
+   "required": 498
+  },
+  "Linear": {
+   "missing": 0,
+   "modules": 31903,
+   "required": 63662
+  },
+  "NGramEmbedding": {
+   "missing": 0,
+   "modules": 1,
+   "required": 131
+  },
+  "PLELayer": {
+   "missing": 0,
+   "modules": 1,
+   "required": 1
+  },
+  "QSAIndexer": {
+   "missing": 0,
+   "modules": 11,
+   "required": 0
+  },
+  "Qwen4ExpMTPInputLayer": {
+   "missing": 0,
+   "modules": 1,
+   "required": 1
+  },
+  "Qwen4ExpMTPStackOut": {
+   "missing": 0,
+   "modules": 1,
+   "required": 0
+  },
+  "RMSNorm": {
+   "missing": 0,
+   "modules": 48,
+   "required": 48
+  },
+  "TransformerBlock": {
+   "missing": 0,
+   "modules": 41,
+   "required": 0
+  }
+ },
+ "claimed_keys": 128308,
+ "components": {
+  "mtp": {
+   "class_name": "Qwen4ExpMTPModel",
+   "missing": 0,
+   "required_keys": 1577,
+   "top_level_modules": 3,
+   "walked_modules": 795
+  },
+  "text": {
+   "class_name": "Qwen4MoeVLModel",
+   "missing": 0,
+   "required_keys": 62855,
+   "top_level_modules": 45,
+   "walked_modules": 31451
+  }
+ },
+ "dev_feature_gated_residual_load_proj": true,
+ "exllamav3_commit": "7664d484e0f44d15c65bf1b89259649b185ebd4c",
+ "gated_residual_proj_resolved": {
+  "dense": 4,
+  "exl3": 164
+ },
+ "gated_residual_sites_resolved": {
+  "mtp_attn": 1,
+  "mtp_mixer": 1,
+  "mtp_mlp": 1,
+  "text_attn": 40,
+  "text_mixer": 1,
+  "text_mlp": 40
+ },
+ "header_mismatch": 0,
+ "index_keys": 128641,
+ "missing": [],
+ "missing_count": 0,
+ "passed": true,
+ "required_keys_checked": 64432,
+ "shape_bad": [],
+ "shape_bad_count": 0,
+ "shards": 13,
+ "unclaimed_by_prefix": {
+  "model.visual.blocks": 324,
+  "model.visual.merger": 6,
+  "model.visual.patch_embed": 2,
+  "model.visual.pos_embed": 1
+ },
+ "unclaimed_in_text_or_mtp_scope": 0,
+ "unclaimed_in_text_or_mtp_scope_sample": [],
+ "unclaimed_keys": 333,
+ "unclassified": [],
+ "unclassified_count": 0,
+ "verdict": "PASS",
+ "vision_keys_not_instantiated_by_text_component": 333
+}

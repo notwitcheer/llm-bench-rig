@@ -1,0 +1,525 @@
+{
+ "baseline": {
+  "st_ids": 899,
+  "st_correct": 783,
+  "st_capped": 0,
+  "s5_entries": 100,
+  "s5_correct": 65,
+  "board": {
+   "mmlu": 83.1,
+   "arc_challenge": 95.56,
+   "hellaswag": 93.59,
+   "humaneval": 89.02,
+   "gsm8k": 93.48
+  },
+  "q_avg": 90.95,
+  "speed": {
+   "base_d0": 195.85,
+   "base_d64k_nodraft": 182.01,
+   "base_d64k_served": 287.07
+  }
+ },
+ "rungs": {
+  "r1": {
+   "slug": "q4ladder-r1-ista-iq3xxs",
+   "st": {
+    "n": 899,
+    "rung_correct": 782,
+    "base_correct": 783,
+    "rung_only": 27,
+    "base_only": 28,
+    "p_raw": 1.0,
+    "diff_frac": -0.11123470522803114,
+    "diff_pp": -0.1112,
+    "ci_lo_pp": -1.7281,
+    "ci_hi_pp": 1.5056,
+    "p_holm": 1.0,
+    "verdict": "HOLDS",
+    "note": ""
+   },
+   "st_verdict": "HOLDS",
+   "st_floor": false,
+   "st_moved": false,
+   "s5": {
+    "n": 100,
+    "rung_correct": 65,
+    "base_correct": 65,
+    "rung_only": 7,
+    "base_only": 7,
+    "p_raw": 1.0,
+    "diff_frac": 0.0,
+    "diff_pp": 0.0,
+    "ci_lo_pp": -7.3335,
+    "ci_hi_pp": 7.3335,
+    "p_holm": 1.0,
+    "verdict": "HOLDS",
+    "note": ""
+   },
+   "s5_verdict": "HOLDS",
+   "board": {
+    "scores": {
+     "mmlu": 83.04,
+     "arc_challenge": 95.99,
+     "hellaswag": 93.77,
+     "humaneval": 92.07,
+     "gsm8k": 91.66
+    },
+    "q_avg": 91.31,
+    "delta": 0.36,
+    "lower_tasks": 2,
+    "verdict": "HOLDS"
+   },
+   "speed": {
+    "d0": 217.59,
+    "d64k": 191.41,
+    "served64": 334.13,
+    "ratio_d0": 1.111,
+    "ratio_d64k_nodraft": 1.052,
+    "ratio_served64": 1.164,
+    "speed_win_nodraft_d64k": false,
+    "served64_acceptance": 0.9598,
+    "served64_drafts": 174
+   },
+   "gates": [],
+   "incomplete": [],
+   "refused": null,
+   "verdict": "HOLDS",
+   "pending_note": "",
+   "resume": "",
+   "comparator_context": {
+    "label": "Qwen3.8-27B Q6_K (CONTEXT ONLY, never enters a verdict)",
+    "st": "794/899",
+    "s5": "81/100",
+    "q_avg": 93.66,
+    "speed_d0_nodraft": 64.26,
+    "speed_d64k_nodraft": 55.34,
+    "speed_d64k_served": 134.31
+   }
+  },
+  "r2": {
+   "slug": "q4ladder-r2-ud-iq3xxs",
+   "st": {
+    "n": 899,
+    "rung_correct": 780,
+    "base_correct": 783,
+    "rung_only": 26,
+    "base_only": 29,
+    "p_raw": 0.787706,
+    "diff_frac": -0.3337041156840934,
+    "diff_pp": -0.3337,
+    "ci_lo_pp": -1.9504,
+    "ci_hi_pp": 1.283,
+    "p_holm": 1.0,
+    "verdict": "HOLDS",
+    "note": ""
+   },
+   "st_verdict": "HOLDS",
+   "st_floor": false,
+   "st_moved": false,
+   "s5": {
+    "n": 100,
+    "rung_correct": 70,
+    "base_correct": 65,
+    "rung_only": 10,
+    "base_only": 5,
+    "p_raw": 0.301758,
+    "diff_frac": 5.0,
+    "diff_pp": 5.0,
+    "ci_lo_pp": -2.5274,
+    "ci_hi_pp": 12.5274,
+    "p_holm": 1.0,
+    "verdict": "HOLDS",
+    "note": ""
+   },
+   "s5_verdict": "HOLDS",
+   "board": {
+    "scores": {
+     "mmlu": 83.25,
+     "arc_challenge": 96.67,
+     "hellaswag": 93.69,
+     "humaneval": 89.02,
+     "gsm8k": 93.56
+    },
+    "q_avg": 91.24,
+    "delta": 0.29,
+    "lower_tasks": 0,
+    "verdict": "HOLDS"
+   },
+   "speed": {
+    "d0": 201.72,
+    "d64k": 186.52,
+    "served64": 316.59,
+    "ratio_d0": 1.03,
+    "ratio_d64k_nodraft": 1.025,
+    "ratio_served64": 1.103,
+    "speed_win_nodraft_d64k": false,
+    "served64_acceptance": 0.8956,
+    "served64_drafts": 182
+   },
+   "gates": [],
+   "incomplete": [],
+   "refused": null,
+   "verdict": "HOLDS",
+   "pending_note": "",
+   "resume": "",
+   "comparator_context": {
+    "label": "Qwen3.8-27B Q6_K (CONTEXT ONLY, never enters a verdict)",
+    "st": "794/899",
+    "s5": "81/100",
+    "q_avg": 93.66,
+    "speed_d0_nodraft": 64.26,
+    "speed_d64k_nodraft": 55.34,
+    "speed_d64k_served": 134.31
+   }
+  },
+  "r3": {
+   "slug": "q4ladder-r3-ud-q3kxl",
+   "st": {
+    "n": 899,
+    "rung_correct": 794,
+    "base_correct": 783,
+    "rung_only": 26,
+    "base_only": 15,
+    "p_raw": 0.117275,
+    "diff_frac": 1.2235817575083425,
+    "diff_pp": 1.2236,
+    "ci_lo_pp": -0.1701,
+    "ci_hi_pp": 2.6173,
+    "p_holm": 0.4691,
+    "verdict": "HOLDS",
+    "note": ""
+   },
+   "st_verdict": "HOLDS",
+   "st_floor": false,
+   "st_moved": false,
+   "s5": {
+    "n": 100,
+    "rung_correct": 69,
+    "base_correct": 65,
+    "rung_only": 8,
+    "base_only": 4,
+    "p_raw": 0.387695,
+    "diff_frac": 4.0,
+    "diff_pp": 4.0,
+    "ci_lo_pp": -2.7441,
+    "ci_hi_pp": 10.7441,
+    "p_holm": 1.0,
+    "verdict": "HOLDS",
+    "note": ""
+   },
+   "s5_verdict": "HOLDS",
+   "board": {
+    "scores": {
+     "mmlu": 83.67,
+     "arc_challenge": 96.16,
+     "hellaswag": 93.55,
+     "humaneval": 88.41,
+     "gsm8k": 93.78
+    },
+    "q_avg": 91.11,
+    "delta": 0.16,
+    "lower_tasks": 2,
+    "verdict": "HOLDS"
+   },
+   "speed": {
+    "d0": 168.4,
+    "d64k": 183.32,
+    "served64": 323.75,
+    "ratio_d0": 0.86,
+    "ratio_d64k_nodraft": 1.007,
+    "ratio_served64": 1.128,
+    "speed_win_nodraft_d64k": false,
+    "served64_acceptance": 0.9543,
+    "served64_drafts": 175
+   },
+   "gates": [],
+   "incomplete": [],
+   "refused": null,
+   "verdict": "HOLDS",
+   "pending_note": "",
+   "resume": "",
+   "comparator_context": {
+    "label": "Qwen3.8-27B Q6_K (CONTEXT ONLY, never enters a verdict)",
+    "st": "794/899",
+    "s5": "81/100",
+    "q_avg": 93.66,
+    "speed_d0_nodraft": 64.26,
+    "speed_d64k_nodraft": 55.34,
+    "speed_d64k_served": 134.31
+   }
+  },
+  "r4": {
+   "slug": "q4ladder-r4-ud-iq2xxs",
+   "st": {
+    "n": 899,
+    "rung_correct": 786,
+    "base_correct": 783,
+    "rung_only": 28,
+    "base_only": 25,
+    "p_raw": 0.783846,
+    "diff_frac": 0.3337041156840934,
+    "diff_pp": 0.3337,
+    "ci_lo_pp": -1.2533,
+    "ci_hi_pp": 1.9207,
+    "p_holm": 1.0,
+    "verdict": "HOLDS",
+    "note": ""
+   },
+   "st_verdict": "HOLDS",
+   "st_floor": false,
+   "st_moved": false,
+   "s5": {
+    "n": 100,
+    "rung_correct": 64,
+    "base_correct": 65,
+    "rung_only": 11,
+    "base_only": 12,
+    "p_raw": 1.0,
+    "diff_frac": -1.0,
+    "diff_pp": -1.0,
+    "ci_lo_pp": -10.3976,
+    "ci_hi_pp": 8.3976,
+    "p_holm": 1.0,
+    "verdict": "INCONCLUSIVE",
+    "note": ""
+   },
+   "s5_verdict": "INCONCLUSIVE",
+   "board": {
+    "scores": {
+     "mmlu": 82.75,
+     "arc_challenge": 96.42,
+     "hellaswag": 92.71,
+     "humaneval": 87.8,
+     "gsm8k": 93.33
+    },
+    "q_avg": 90.6,
+    "delta": -0.35,
+    "lower_tasks": 4,
+    "verdict": "HOLDS"
+   },
+   "speed": {
+    "d0": 207.26,
+    "d64k": 188.66,
+    "served64": 329.78,
+    "ratio_d0": 1.058,
+    "ratio_d64k_nodraft": 1.037,
+    "ratio_served64": 1.149,
+    "speed_win_nodraft_d64k": false,
+    "served64_acceptance": 0.9598,
+    "served64_drafts": 174
+   },
+   "gates": [],
+   "incomplete": [],
+   "refused": null,
+   "verdict": "INCONCLUSIVE",
+   "pending_note": "",
+   "resume": "",
+   "comparator_context": {
+    "label": "Qwen3.8-27B Q6_K (CONTEXT ONLY, never enters a verdict)",
+    "st": "794/899",
+    "s5": "81/100",
+    "q_avg": 93.66,
+    "speed_d0_nodraft": 64.26,
+    "speed_d64k_nodraft": 55.34,
+    "speed_d64k_served": 134.31
+   }
+  }
+ },
+ "mode": "full",
+ "family": {
+  "st_complete": true,
+  "s5_complete": true
+ },
+ "inputs": {
+  "/home/witcheer/agenttest-v2/results/q4ladder-q4ladder-r1-ista-iq3xxs/q4ladder-r1-ista-iq3xxs-f16/summary.json": "407b20c2372d88913c38868804baa9033e7938cb5b56f1bb17128edd1408cfe7",
+  "/home/witcheer/agenttest-v2/results/q4ladder-q4ladder-r2-ud-iq3xxs/q4ladder-r2-ud-iq3xxs-f16/summary.json": "19045a54f3bf7b0e369ff76177587a6d09aed780ba121c9faa357d9ce83931e9",
+  "/home/witcheer/agenttest-v2/results/q4ladder-q4ladder-r3-ud-q3kxl/q4ladder-r3-ud-q3kxl-f16/summary.json": "846148a6e0978edde726fd831faded66e2fd9a4f56642a4d072e8e6c768eda69",
+  "/home/witcheer/agenttest-v2/results/q4ladder-q4ladder-r4-ud-iq2xxs/q4ladder-r4-ud-iq2xxs-f16/summary.json": "4eb143022464aa23b4a070cc89e7fe9e330f0be4af470579e9e3b2214ac67059",
+  "/home/witcheer/benchmark-rig/results/q4ladder-r1-ista-iq3xxs/fit/fit-f16.json": "fa0f27350ade79879e5491937e48aa0b782137d4e2256653b75e97fd8e764747",
+  "/home/witcheer/benchmark-rig/results/q4ladder-r1-ista-iq3xxs/fit/fit-q8_0.json": "8fe461a290c015e52a4e305dbd5c462dc17c2dda4956630386e6b112d6e17698",
+  "/home/witcheer/benchmark-rig/results/q4ladder-r1-ista-iq3xxs/quality.json": "1c0055bc593dd9a1b33602b3d82a6cab14d3a3b850a038ecfa85f10ef02c469b",
+  "/home/witcheer/benchmark-rig/results/q4ladder-r1-ista-iq3xxs/speed.json": "b2b432a357c21123eee46ecffa82c4ddbd77454c51767c62bd4be223c4bb5786",
+  "/home/witcheer/benchmark-rig/results/q4ladder-r2-ud-iq3xxs/fit/fit-f16.json": "359f9ba4439653c7064c7663c5a8e06bd4f4676846510ba86ad922e223a2a263",
+  "/home/witcheer/benchmark-rig/results/q4ladder-r2-ud-iq3xxs/fit/fit-q8_0.json": "bbf4ed7c530ffc4b4128dd5346a4557fdbaf7adebc4e434c9ab7576669304017",
+  "/home/witcheer/benchmark-rig/results/q4ladder-r2-ud-iq3xxs/quality.json": "c32d5e7828fe7bc065ec313caf6ca691047a94768f87ab1ceb1c50ee9bc09bf3",
+  "/home/witcheer/benchmark-rig/results/q4ladder-r2-ud-iq3xxs/speed.json": "8ff616a7665f9cb3343d085990bab4bdef1d5fce457867b3cca29c4ab716fbf3",
+  "/home/witcheer/benchmark-rig/results/q4ladder-r3-ud-q3kxl/fit/fit-f16.json": "b0f21aa5ce5e9850b724b88452682fd8028b4a4e26bc8433901fd6fba8f58ffd",
+  "/home/witcheer/benchmark-rig/results/q4ladder-r3-ud-q3kxl/fit/fit-q8_0.json": "ca38cfb01c54f36efca360c8f5e81e60c3c777b5597a5b0adfac998ee803134d",
+  "/home/witcheer/benchmark-rig/results/q4ladder-r3-ud-q3kxl/quality.json": "e6a8469e50e9904657ee6dfb3cc04a1da9e69c7e65b8c933bd86584385a62c89",
+  "/home/witcheer/benchmark-rig/results/q4ladder-r3-ud-q3kxl/speed.json": "a4e30b1c83d595deab6abe46d9a34ed85b7e81fdfd15b0904aa9440e50c1618b",
+  "/home/witcheer/benchmark-rig/results/q4ladder-r4-ud-iq2xxs/fit/fit-f16.json": "38c14c1c4d8b66993d34a4f9e3736641fe857e1b153ff3a2144bf8d1b39f7b1e",
+  "/home/witcheer/benchmark-rig/results/q4ladder-r4-ud-iq2xxs/fit/fit-q8_0.json": "4afdec250a2a64db7a16713d5cea8f57c182bddb485b37391c04b7f877d58586",
+  "/home/witcheer/benchmark-rig/results/q4ladder-r4-ud-iq2xxs/quality.json": "1bf90cb958a30431844486e08ece69b540c51aa9f80e347d24cc06c908ddef5b",
+  "/home/witcheer/benchmark-rig/results/q4ladder-r4-ud-iq2xxs/speed.json": "65272de75081e233f973fbd27a037e7d5df3d3843d66608a3744ec41e36efe67",
+  "/home/witcheer/benchmark-rig/results/qwen3-8-27b-q6-k/quality.json": "779c6d305f30b0f80adb123fabc81bea678d1cd4c1f344bedb53e91fb8b5a3bb",
+  "/home/witcheer/benchmark-rig/results/qwen4-35b-a3b-ud-q4-k-m/fit/fit-f16.json": "7499d78a7df5d332e6872a702beb4e58fd7e990a396014a43faee7d23e13452f",
+  "/home/witcheer/benchmark-rig/results/qwen4-35b-a3b-ud-q4-k-m/fit/fit-q8_0.json": "9bf2ed38cf6e1bcb537445c695351b833b49097580499bd62f792ebe19914286",
+  "/home/witcheer/benchmark-rig/results/qwen4-35b-a3b-ud-q4-k-m/quality.json": "b91a021cceed7ba9ce139e310e79ee9ce266a0cb53348425937f1467894e42e8",
+  "/home/witcheer/benchmark-rig/results/qwen4-35b-a3b-ud-q4-k-m/speed.json": "de3f6655df068c69f550277790eb625ee126b765c29b43eb484da41b9c3f17cc",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/q4ladder-r1-ista-iq3xxs-s5-on/multi_turn.jsonl": "32470000f4d5dfe1f82c96eb3969661f944628ad761f7e325e11ea5f5435cbc6",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/q4ladder-r1-ista-iq3xxs-s5-on/special-parity.json": "ce9e3ca85d3a5dd997433698899b980a7c4f4fa2458d08763c994a2c1f887865",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/q4ladder-r1-ista-iq3xxs-s5-on/summary.json": "62aba2472bcfe3303c345735607c7c4eb9f2c923634afe368ef8a513d75608ae",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/q4ladder-r1-ista-iq3xxs-s5-on/tokenize_parity.json": "e2a21aee76b19e6b2939150c27e3cc34e9a11b327224758c097420f6000793c2",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/q4ladder-r1-ista-iq3xxs-st-on/items.jsonl": "aedfb0707876b755d51cfc71516b6ff1d984caf73767a92ea93b8aec5bcf785d",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/q4ladder-r1-ista-iq3xxs-st-on/special-parity.json": "ce9e3ca85d3a5dd997433698899b980a7c4f4fa2458d08763c994a2c1f887865",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/q4ladder-r1-ista-iq3xxs-st-on/summary.json": "10b423988f140bc42697438ce52b2d6d494ede17cc72352bec1bf7e635a3db3e",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/q4ladder-r1-ista-iq3xxs-st-on/tokenize_parity.json": "e2a21aee76b19e6b2939150c27e3cc34e9a11b327224758c097420f6000793c2",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/q4ladder-r2-ud-iq3xxs-s5-on/multi_turn.jsonl": "ab448218e793f1b1c9a7f16b68475d85340b3d036b21a6142857fda8ce5bbb05",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/q4ladder-r2-ud-iq3xxs-s5-on/special-parity.json": "83d35ac661cba2bac03f2fe1249544299e01aa847ba1f5b0a83eaa9f4be24313",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/q4ladder-r2-ud-iq3xxs-s5-on/summary.json": "4eb5cb021df1fdedc9c79de64c129af17df89d753e4d9761e0d19782569a49b9",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/q4ladder-r2-ud-iq3xxs-s5-on/tokenize_parity.json": "e2a21aee76b19e6b2939150c27e3cc34e9a11b327224758c097420f6000793c2",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/q4ladder-r2-ud-iq3xxs-st-on/items.jsonl": "42b21d6bfb1e069802bb211ca791bc2e22a6d4a96fdd36247b4d8202a37b0f77",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/q4ladder-r2-ud-iq3xxs-st-on/special-parity.json": "83d35ac661cba2bac03f2fe1249544299e01aa847ba1f5b0a83eaa9f4be24313",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/q4ladder-r2-ud-iq3xxs-st-on/summary.json": "8c26e7b7e047500f615b3df03e4ed8216ec5f32f96ace77c15fdac43bd24978f",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/q4ladder-r2-ud-iq3xxs-st-on/tokenize_parity.json": "e2a21aee76b19e6b2939150c27e3cc34e9a11b327224758c097420f6000793c2",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/q4ladder-r3-ud-q3kxl-s5-on/multi_turn.jsonl": "226c208ea867574d330bfae3c3903ad3c3d1d1b51eb3b1c3bedb2e08b270b3cb",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/q4ladder-r3-ud-q3kxl-s5-on/special-parity.json": "c1b81105a903ad70be04b001bb11185e2e5d2abe24e317a8d565a6f84c06dfa2",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/q4ladder-r3-ud-q3kxl-s5-on/summary.json": "83064f4d3e685a13811119034f387427e1be4a57465b8a4cfdf8a316982e33d9",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/q4ladder-r3-ud-q3kxl-s5-on/tokenize_parity.json": "e2a21aee76b19e6b2939150c27e3cc34e9a11b327224758c097420f6000793c2",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/q4ladder-r3-ud-q3kxl-st-on/items.jsonl": "66296fead24647d5107bfe60ef491ccda0f9fcebd33655f3483153f9a538525c",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/q4ladder-r3-ud-q3kxl-st-on/special-parity.json": "c1b81105a903ad70be04b001bb11185e2e5d2abe24e317a8d565a6f84c06dfa2",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/q4ladder-r3-ud-q3kxl-st-on/summary.json": "4ac289ffc2fb17bb96857ca79720a15b3d8e7c1678a462a09657c93bef3c5148",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/q4ladder-r3-ud-q3kxl-st-on/tokenize_parity.json": "e2a21aee76b19e6b2939150c27e3cc34e9a11b327224758c097420f6000793c2",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/q4ladder-r4-ud-iq2xxs-s5-on/multi_turn.jsonl": "78b39c05ab50b563494c5f3746a951b98fe503f1c516f825c2a68699af781d63",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/q4ladder-r4-ud-iq2xxs-s5-on/special-parity.json": "88220f8991377114425f5f60286d2b93ba7c888b492eda077b4c3b690d06e0e2",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/q4ladder-r4-ud-iq2xxs-s5-on/summary.json": "a8ed66a46654f0e4e0e03cb710f0ef67f78e36233a24c9940fab5f0967df68f6",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/q4ladder-r4-ud-iq2xxs-s5-on/tokenize_parity.json": "e2a21aee76b19e6b2939150c27e3cc34e9a11b327224758c097420f6000793c2",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/q4ladder-r4-ud-iq2xxs-st-on/items.jsonl": "0693280facf89e18424609aa5da2961c979d8d21c24788c3e313ae194ed4766c",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/q4ladder-r4-ud-iq2xxs-st-on/special-parity.json": "88220f8991377114425f5f60286d2b93ba7c888b492eda077b4c3b690d06e0e2",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/q4ladder-r4-ud-iq2xxs-st-on/summary.json": "3dcf4b0a13f678e1b9154f284d68a5bf360b4f4948ff8aeb087f1369c7e9db66",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/q4ladder-r4-ud-iq2xxs-st-on/tokenize_parity.json": "e2a21aee76b19e6b2939150c27e3cc34e9a11b327224758c097420f6000793c2",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/qwen3-8-27b-q6-k-s5-on/multi_turn.jsonl": "106f540a4ca3108cb200284eb42b8684bda3facd122668ad23d1a011771f593e",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/qwen3-8-27b-q6-k-s5-on/summary.json": "d37ab98c6a4fbdeb1bc5fcc7b1a8dfbd765447548f069efe2aacb3e0e499b7cf",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/qwen3-8-27b-q6-k-s5-on/tokenize_parity.json": "c25175faf7b979c1bc11cebc63a890da0f267999a7646aa43bcfdd823c205634",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/qwen3-8-27b-q6-k-st-on/items.jsonl": "cb2cc1a5ad7c64cbc4cb96c6d97f251ed0fef5f9ab9b0165b8b2778ed9f4cbba",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/qwen3-8-27b-q6-k-st-on/summary.json": "9002a15a8303b7455b5525a7a24f930002053191ebbe4a73f4c015ea6e231ef9",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/qwen3-8-27b-q6-k-st-on/tokenize_parity.json": "c25175faf7b979c1bc11cebc63a890da0f267999a7646aa43bcfdd823c205634",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/qwen4-35b-a3b-ud-q4-k-m-s5-on/multi_turn.jsonl": "fd1923571438ffc0233995775899377f44d3379aebdb1fc376b92dab41543634",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/qwen4-35b-a3b-ud-q4-k-m-s5-on/special-parity.json": "92f9c75f2c862cec337b0f68f79bd0abc7148f379a88d7a3822f717ed21609c9",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/qwen4-35b-a3b-ud-q4-k-m-s5-on/summary.json": "fb387987ac041a2458dd44674541787b1a03772ff973a796b6b895166a69ea8d",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/qwen4-35b-a3b-ud-q4-k-m-s5-on/tokenize_parity.json": "e2a21aee76b19e6b2939150c27e3cc34e9a11b327224758c097420f6000793c2",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/qwen4-35b-a3b-ud-q4-k-m-st-on/items.jsonl": "e4541674a43c815d610c896bec6ef9b485223583c35868036e90fcc6817a78a9",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/qwen4-35b-a3b-ud-q4-k-m-st-on/special-parity.json": "92f9c75f2c862cec337b0f68f79bd0abc7148f379a88d7a3822f717ed21609c9",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/qwen4-35b-a3b-ud-q4-k-m-st-on/summary.json": "86b3a77fa6831dfd13b3d7405cef39a4a77502c2652e0a47152df04c660e1b82",
+  "/home/witcheer/benchmark-rig/results/toolcall-v1/qwen4-35b-a3b-ud-q4-k-m-st-on/tokenize_parity.json": "e2a21aee76b19e6b2939150c27e3cc34e9a11b327224758c097420f6000793c2"
+ },
+ "baseline_check": {
+  "rows": [
+   {
+    "check": "st-on unique ids (of 899)",
+    "prereg": 899,
+    "measured": 899,
+    "gating": true,
+    "ok": true
+   },
+   {
+    "check": "st-on correct, unique ids",
+    "prereg": 783,
+    "measured": 783,
+    "gating": true,
+    "ok": true
+   },
+   {
+    "check": "S5 correct (of 100)",
+    "prereg": 65,
+    "measured": 65,
+    "gating": true,
+    "ok": true
+   },
+   {
+    "check": "board5 mmlu",
+    "prereg": 83.1,
+    "measured": 83.1,
+    "gating": true,
+    "ok": true
+   },
+   {
+    "check": "board5 arc_challenge",
+    "prereg": 95.56,
+    "measured": 95.56,
+    "gating": true,
+    "ok": true
+   },
+   {
+    "check": "board5 hellaswag",
+    "prereg": 93.59,
+    "measured": 93.59,
+    "gating": true,
+    "ok": true
+   },
+   {
+    "check": "board5 humaneval",
+    "prereg": 89.02,
+    "measured": 89.02,
+    "gating": true,
+    "ok": true
+   },
+   {
+    "check": "board5 gsm8k",
+    "prereg": 93.48,
+    "measured": 93.48,
+    "gating": true,
+    "ok": true
+   },
+   {
+    "check": "board5 q_avg",
+    "prereg": 90.95,
+    "measured": 90.95,
+    "gating": true,
+    "ok": true
+   },
+   {
+    "check": "speed no-draft d0 tok/s (f16_kv depth 0)",
+    "prereg": 186.94,
+    "measured": 195.85,
+    "gating": false,
+    "ok": false
+   },
+   {
+    "check": "speed no-draft d64k tok/s (f16_kv depth 65536)",
+    "prereg": 182.01,
+    "measured": 182.01,
+    "gating": false,
+    "ok": true
+   },
+   {
+    "check": "speed as-served d64k tok/s (served_q4_mtp2_f16)",
+    "prereg": 287.07,
+    "measured": 287.07,
+    "gating": false,
+    "ok": true
+   },
+   {
+    "check": "as-served d64k draft acceptance (PREREG caveat)",
+    "prereg": "1.000 over 170 drafts",
+    "measured": "0.8511 over 188 drafts",
+    "gating": false,
+    "ok": false
+   },
+   {
+    "check": "served chat template sha (summary; PREREG frozen value is the GGUF-embedded 50383841..., checked by the body)",
+    "prereg": "529011739d28ea415eb66acad3f93e30e7b62c1b6706b90958ed8519efeb53c3",
+    "measured": "529011739d28ea415eb66acad3f93e30e7b62c1b6706b90958ed8519efeb53c3",
+    "gating": false,
+    "ok": true
+   },
+   {
+    "check": "9d2z own s7 gates clean (tokenize parity, special parity, template, S5 budget/force)",
+    "prereg": "0 trips",
+    "measured": "0 trips",
+    "gating": true,
+    "ok": true
+   }
+  ],
+  "gating_ok": true,
+  "non_gating_mismatch": [
+   "speed no-draft d0 tok/s (f16_kv depth 0)",
+   "as-served d64k draft acceptance (PREREG caveat)"
+  ]
+ },
+ "status": "COMPLETE",
+ "rungs_present": 4,
+ "allow_partial": false,
+ "self_check": false,
+ "complete": true
+}
