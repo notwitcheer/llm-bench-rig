@@ -1,0 +1,46 @@
+{
+ "clip": "post-media/clips/race-llama-vs-basalt-raw.mp4",
+ "frames": 458,
+ "seconds": 18.3,
+ "race_s": 15.8,
+ "segments": [
+  [
+   -0.0,
+   15.8,
+   1.0
+  ]
+ ],
+ "left": {
+  "finish_s": 15.8,
+  "end": "done",
+  "tokens_server": 3283,
+  "tokens_stream_deltas": 2904,
+  "tokens_exact_from_usage": 3323,
+  "tok_s_mean_while_generating": 212.5,
+  "tok_s_peak_6s": 255.1,
+  "tok_s_mean_over_take": 209.7,
+  "engine": "llama",
+  "vram_mib_max": 24958,
+  "requests": 8,
+  "request_errors": 1,
+  "leak_masked_states": 0,
+  "counter_vs_usage_pct": -1.2
+ },
+ "right": {
+  "finish_s": 8.8,
+  "end": "done",
+  "tokens_server": 4421,
+  "tokens_stream_deltas": 4094,
+  "tokens_exact_from_usage": 4475,
+  "tok_s_mean_while_generating": 499.5,
+  "tok_s_peak_6s": 646.2,
+  "tok_s_mean_over_take": 506.5,
+  "engine": "basalt",
+  "vram_mib_max": 21468,
+  "requests": 7,
+  "request_errors": 0,
+  "leak_masked_states": 1,
+  "counter_vs_usage_pct": -1.21
+ },
+ "ffmpeg_rc": 0
+}

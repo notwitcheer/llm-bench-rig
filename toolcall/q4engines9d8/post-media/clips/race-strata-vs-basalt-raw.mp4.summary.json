@@ -1,0 +1,46 @@
+{
+ "clip": "post-media/clips/race-strata-vs-basalt-raw.mp4",
+ "frames": 518,
+ "seconds": 20.7,
+ "race_s": 18.2,
+ "segments": [
+  [
+   -0.0,
+   18.2,
+   1.0
+  ]
+ ],
+ "left": {
+  "finish_s": 18.2,
+  "end": "done",
+  "tokens_server": 1663,
+  "tokens_stream_deltas": 1433,
+  "tokens_exact_from_usage": 1762,
+  "tok_s_mean_while_generating": 116.0,
+  "tok_s_peak_6s": 259.8,
+  "tok_s_mean_over_take": 96.6,
+  "engine": "llama",
+  "vram_mib_max": 31314,
+  "requests": 7,
+  "request_errors": 0,
+  "leak_masked_states": 0,
+  "counter_vs_usage_pct": -5.62
+ },
+ "right": {
+  "finish_s": 8.8,
+  "end": "done",
+  "tokens_server": 4421,
+  "tokens_stream_deltas": 4094,
+  "tokens_exact_from_usage": 4475,
+  "tok_s_mean_while_generating": 499.5,
+  "tok_s_peak_6s": 646.2,
+  "tok_s_mean_over_take": 506.5,
+  "engine": "basalt",
+  "vram_mib_max": 21468,
+  "requests": 7,
+  "request_errors": 0,
+  "leak_masked_states": 1,
+  "counter_vs_usage_pct": -1.21
+ },
+ "ffmpeg_rc": 0
+}
