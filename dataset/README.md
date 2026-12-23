@@ -39,6 +39,10 @@ configs:
     data_files:
       - split: train
         path: cascade-tools/budget.csv
+  - config_name: pack-of-pups
+    data_files:
+      - split: train
+        path: pack-of-pups/pairs.csv
 ---
 
 # RTX 5090 LLM Benchmarks
@@ -47,6 +51,7 @@ Speed and quality benchmarks for quantized LLMs on NVIDIA RTX 5090 32GB, measure
 
 ## explore and reproduce
 
+- [Pack of Pups vs Qwen4 IQ3](https://github.com/notwitcheer/llm-bench-rig/blob/main/reports/pack-of-pups.md) · [899 paired tests](https://huggingface.co/datasets/witcheer/rtx-5090-benchmarks/tree/main/pack-of-pups) · [CPU replay](https://github.com/notwitcheer/llm-bench-rig/tree/main/toolcall/pack-of-pups). In `pack-of-pups`, filter for rows where only one `result` is `pass`. The scores differ by two, but the grades differ on 56 prompts. One RTX 5090, single-turn, no tools executed.
 - [Cascade 3 and Qwen4: correct batch, missing call](https://github.com/notwitcheer/llm-bench-rig/blob/main/reports/cascade-tools.md). [900 inventory responses and 7,192 budget records](https://huggingface.co/datasets/witcheer/rtx-5090-benchmarks/tree/main/cascade-tools) · [offline replay](https://github.com/notwitcheer/llm-bench-rig/tree/main/toolcall/cascade9e2). In `cascade-tools-ledger`, pair C and Q on `id`. At about 52k tokens, 16 Cascade responses contained both correct values in `text` but no native call in `functions`. In `cascade-tools-budget`, pair the four configurations on `mode,id`. These are single-turn evaluation logs, not training examples. No tools ran.
 
 - [Qwen4 worker queues](https://github.com/notwitcheer/llm-bench-rig/blob/main/reports/qwen4-worker-queues.md): [4,320 attempts](https://huggingface.co/datasets/witcheer/rtx-5090-benchmarks/tree/main/qwen4-workers) and 24 windows. [Replay the comparison without a GPU](https://github.com/notwitcheer/llm-bench-rig/tree/main/agent-capacity-followup). Join on `rep, workers` for window metrics and `rep, job_id, family, seed` across worker counts. The two new configs are evaluation records, not training examples.
