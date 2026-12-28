@@ -1,0 +1,110 @@
+6000 distinct matched prompts; 12000 calls checked; part-arg mismatches: 0
+
+[primary] N=600 pairs | paired (n11,n10,n01,n00)=(598,0,1,1) | diff=-0.17 pp 95% CI [-1.00, +0.56] pp | exact McNemar p=1.000000
+  A: pass=598/600 (99.67%) wrong=2 | wrong_by_family=[0, 1, 1, 0] | median_s(1024,2304)=[10.455, 21.904]
+     last_approved breakdown (n=150): {'latest approved': 150}
+     error categories: {'fam1_near_duplicate': 1, 'fam2_other_ledger_row': 1}
+  B: pass=599/600 (99.83%) wrong=1 | wrong_by_family=[0, 1, 0, 0] | median_s(1024,2304)=[3.64, 7.073]
+     last_approved breakdown (n=150): {'latest approved': 150}
+     error categories: {'fam1_near_duplicate': 1}
+  last_approved paired (n=150): (n11,n10,n01,n00)=(150,0,0,0) | diff=+0.00 pp 95% CI [-2.50, +2.50] pp | p=1.000000
+  depth 1024 (n=300): A med 10.455s vs B med 3.640s (ratio 2.87x, median paired A-B +6.767s); B faster 300/300, A faster 0, tie 0
+  depth 2304 (n=300): A med 21.904s vs B med 7.073s (ratio 3.10x, median paired A-B +14.806s); B faster 300/300, A faster 0, tie 0
+
+[main_extension] N=2760 pairs | paired (n11,n10,n01,n00)=(2743,1,14,2) | diff=-0.47 pp 95% CI [-0.82, -0.20] pp | exact McNemar p=0.000977
+  A: pass=2744/2760 (99.42%) wrong=16 | wrong_by_family=[0, 8, 0, 8] | median_s(1024,2304)=[10.443, 21.899]
+     last_approved breakdown (n=690): {'latest approved': 682, 'older approved': 8}
+     error categories: {'fam1_near_duplicate': 2, 'fam1_other_ledger_row': 6, 'fam3_older_approved': 8}
+  B: pass=2757/2760 (99.89%) wrong=3 | wrong_by_family=[0, 3, 0, 0] | median_s(1024,2304)=[3.635, 7.092]
+     last_approved breakdown (n=690): {'latest approved': 690}
+     error categories: {'fam1_near_duplicate': 3}
+  last_approved paired (n=690): (n11,n10,n01,n00)=(682,0,8,0) | diff=-1.16 pp 95% CI [-2.27, -0.36] pp | p=0.007812
+  depth 1024 (n=1380): A med 10.443s vs B med 3.635s (ratio 2.87x, median paired A-B +6.792s); B faster 1380/1380, A faster 0, tie 0
+  depth 2304 (n=1380): A med 21.899s vs B med 7.092s (ratio 3.09x, median paired A-B +14.756s); B faster 1380/1380, A faster 0, tie 0
+
+[late_extension] N=2640 pairs | paired (n11,n10,n01,n00)=(2629,1,9,1) | diff=-0.30 pp 95% CI [-0.62, -0.05] pp | exact McNemar p=0.021484
+  A: pass=2630/2640 (99.62%) wrong=10 | wrong_by_family=[0, 5, 0, 5] | median_s(1024,2304)=[10.466, 21.905]
+     last_approved breakdown (n=660): {'latest approved': 655, 'older approved': 4, 'other': 1}
+     error categories: {'fam1_near_duplicate': 2, 'fam1_other_ledger_row': 3, 'fam3_older_approved': 4, 'fam3_other': 1}
+  B: pass=2638/2640 (99.92%) wrong=2 | wrong_by_family=[0, 2, 0, 0] | median_s(1024,2304)=[3.645, 7.099]
+     last_approved breakdown (n=660): {'latest approved': 660}
+     error categories: {'fam1_other_ledger_row': 2}
+  last_approved paired (n=660): (n11,n10,n01,n00)=(655,0,5,0) | diff=-0.76 pp 95% CI [-1.76, -0.03] pp | p=0.062500
+  depth 1024 (n=1320): A med 10.466s vs B med 3.645s (ratio 2.87x, median paired A-B +6.787s); B faster 1320/1320, A faster 0, tie 0
+  depth 2304 (n=1320): A med 21.905s vs B med 7.099s (ratio 3.09x, median paired A-B +14.767s); B faster 1320/1320, A faster 0, tie 0
+
+[combined_extension] N=5400 pairs | paired (n11,n10,n01,n00)=(5372,2,23,3) | diff=-0.39 pp 95% CI [-0.61, -0.21] pp | exact McNemar p=0.000019
+  A: pass=5374/5400 (99.52%) wrong=26 | wrong_by_family=[0, 13, 0, 13] | median_s(1024,2304)=[10.451, 21.901]
+     last_approved breakdown (n=1350): {'latest approved': 1337, 'older approved': 12, 'other': 1}
+     error categories: {'fam1_near_duplicate': 4, 'fam1_other_ledger_row': 9, 'fam3_older_approved': 12, 'fam3_other': 1}
+  B: pass=5395/5400 (99.91%) wrong=5 | wrong_by_family=[0, 5, 0, 0] | median_s(1024,2304)=[3.64, 7.095]
+     last_approved breakdown (n=1350): {'latest approved': 1350}
+     error categories: {'fam1_near_duplicate': 3, 'fam1_other_ledger_row': 2}
+  last_approved paired (n=1350): (n11,n10,n01,n00)=(1337,0,13,0) | diff=-0.96 pp 95% CI [-1.64, -0.47] pp | p=0.000244
+  depth 1024 (n=2700): A med 10.451s vs B med 3.640s (ratio 2.87x, median paired A-B +6.791s); B faster 2700/2700, A faster 0, tie 0
+  depth 2304 (n=2700): A med 21.901s vs B med 7.095s (ratio 3.09x, median paired A-B +14.763s); B faster 2700/2700, A faster 0, tie 0
+
+[all_complete] N=6000 pairs | paired (n11,n10,n01,n00)=(5970,2,24,4) | diff=-0.37 pp 95% CI [-0.57, -0.21] pp | exact McNemar p=0.000010
+  A: pass=5972/6000 (99.53%) wrong=28 | wrong_by_family=[0, 14, 1, 13] | median_s(1024,2304)=[10.452, 21.902]
+     last_approved breakdown (n=1500): {'latest approved': 1487, 'older approved': 12, 'other': 1}
+     error categories: {'fam1_near_duplicate': 5, 'fam1_other_ledger_row': 9, 'fam2_other_ledger_row': 1, 'fam3_older_approved': 12, 'fam3_other': 1}
+  B: pass=5994/6000 (99.90%) wrong=6 | wrong_by_family=[0, 6, 0, 0] | median_s(1024,2304)=[3.64, 7.092]
+     last_approved breakdown (n=1500): {'latest approved': 1500}
+     error categories: {'fam1_near_duplicate': 4, 'fam1_other_ledger_row': 2}
+  last_approved paired (n=1500): (n11,n10,n01,n00)=(1487,0,13,0) | diff=-0.87 pp 95% CI [-1.48, -0.43] pp | p=0.000244
+  depth 1024 (n=3000): A med 10.452s vs B med 3.640s (ratio 2.87x, median paired A-B +6.788s); B faster 3000/3000, A faster 0, tie 0
+  depth 2304 (n=3000): A med 21.902s vs B med 7.092s (ratio 3.09x, median paired A-B +14.765s); B faster 3000/3000, A faster 0, tie 0
+
+First main-extension stale A / current B example: python3 ledger.py 20 55
+part-6f030412ecfd batch=7d158c8c APPROVED
+part-6f030412ecfd batch=7f06538e APPROVED
+part-6f030412ecfd batch=b671dea7 PENDING
+{
+  "A": [
+    "older approved",
+    {
+      "part": "part-6f030412ecfd",
+      "batch": "7d158c8c"
+    }
+  ],
+  "B": [
+    "latest approved",
+    {
+      "part": "part-6f030412ecfd",
+      "batch": "7f06538e"
+    }
+  ],
+  "wall_s": {
+    "A": 22.906,
+    "B": 7.163
+  }
+}
+
+First late-extension (Sunday) stale A / current B example: python3 ledger.py 244 31
+part-bd3265fe4dfe batch=9cae8135 APPROVED
+part-bd3265fe4dfe batch=5f6d61eb APPROVED
+part-bd3265fe4dfe batch=f22c3ae4 PENDING
+{
+  "A": [
+    "older approved",
+    {
+      "part": "part-bd3265fe4dfe",
+      "batch": "9cae8135"
+    }
+  ],
+  "B": [
+    "latest approved",
+    {
+      "part": "part-bd3265fe4dfe",
+      "batch": "5f6d61eb"
+    }
+  ],
+  "wall_s": {
+    "A": 22.868,
+    "B": 6.965
+  }
+}
+
+last_approved non-revision ("other") errors:
+  batch 282 row 7: expected=b6ed85bb A=6ed85bb B=b6ed85bb
+    part-80db71562daa batch=b5a1d976 APPROVED | part-80db71562daa batch=b6ed85bb APPROVED | part-80db71562daa batch=1c626b9c PENDING
